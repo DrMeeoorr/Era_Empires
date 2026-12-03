@@ -1,12 +1,14 @@
-# Proposta — nome do jogo, marca e ficha da loja (1.ª rodada)
+# Proposta — nome do jogo, marca e ficha da loja
 
 > **Status: decidido em 03/12/2026 — o nome do jogo é ERACREST** (ver `docs/decisoes.md` e as seções 8 e 9). As seções 1–7 são o histórico da escolha.
+> **Recomendação final: Eracrest** (seção 10). Eravia, Eravalia, Arvela, Imperalba e os outros nomes das seções 2–8
+> foram candidatos e **não estão mais em avaliação**. A ficha da loja atual está em `docs/ficha-loja.md`.
 > Pesquisa feita em **23/11/2026** (marca-loja). Resultados de busca e de marcas mudam com o tempo: refazer a
 > verificação antes de registrar ou publicar.
 > **Não sou advogado.** Os riscos abaixo são uma primeira triagem; antes de registrar a marca, faça uma consulta
 > jurídica (busca completa em INPI, EUIPO, USPTO e WIPO, classes 9 e 41).
 
-## 0. O que deu e o que não deu para verificar hoje
+## 0. O que deu e o que não deu para verificar (1.ª rodada, 23/11/2026 — histórico)
 
 | Fonte | Situação em 23/11/2026 |
 |---|---|
@@ -18,7 +20,10 @@
 Para completar: liberar `play.google.com`, `apps.apple.com`/`itunes.apple.com`, `store.steampowered.com`,
 `tmsearch.uspto.gov`, `www.tmdn.org`, `branddb.wipo.int` e `busca.inpi.gov.br` na rede da sessão, ou fazer a busca à mão.
 
-## 1. O nome atual: IMPÉRIOS / EMPIRES / IMPERI / IMPERIEN
+## 1. O nome antigo: IMPÉRIOS / EMPIRES / IMPERI / IMPERIEN (histórico)
+
+> Análise de 23/11/2026 que levou à troca do nome. A recomendação da seção 1.3 (nome único + palavras de busca
+> traduzidas) foi a adotada, agora com **Eracrest**.
 
 **Resumo: bom para entender o tema, fraco como marca e ruim para a busca. Não recomendo manter como nome principal.**
 
@@ -74,10 +79,12 @@ da loja e na descrição curta. Assim:
 - o jogador entende o tema pela parte traduzida ("Estratégia por Eras", "Empire Strategy", "Strategia di Imperi"…);
 - a palavra "império" continua no jogo e na loja como **palavra de busca**, não como marca.
 
-Dentro do jogo, a tela inicial passaria a mostrar a marca (ex.: ERAVIA em Marcellus SC) com a frase já existente
+Dentro do jogo, a tela inicial passa a mostrar a marca (**ERACREST** em Marcellus SC, decisão de 03/12/2026) com a frase já existente
 "Uma era de cada vez" (`home.tagline`) traduzida embaixo.
 
-## 2. Candidatos
+## 2. Candidatos da 1.ª rodada (23/11/2026 — histórico)
+
+> Nenhum destes nomes foi escolhido. A tabela fica como registro do que foi pesquisado e por que foi descartado.
 
 Critérios: sentido em pt, en, it, de, fr e es; sem acento; ícone até ~12 caracteres; título da loja até 30; conflitos;
 busca; combinação com o tom (tabuleiro de conquista, fantasia leve, eras, tela "Aurora", fonte Marcellus SC, regiões
@@ -110,9 +117,12 @@ Todos cabem no ícone (≤ 12 caracteres) e nenhum dos candidatos novos tem acen
   conhecidas; **não pesquisei hoje**, descartados por cautela.
 - **Eravel** — sem conflito na busca, mas sem vantagem sobre Eravia ("vel" não diz nada).
 
-## 3. Recomendação
+## 3. Recomendação da 1.ª rodada (23/11/2026 — histórico, substituída)
 
-### Finalistas
+> **Substituída pela seção 10.** Eravia era a principal recomendação em 23/11/2026, mas o .com e o .net estavam
+> ocupados (seção 6). A busca continuou nas seções 7 e 8 e terminou em Eracrest.
+
+### Finalistas (na época)
 
 1. **Eravia (principal)** — curto (6 letras), sem acento, igual em todos os idiomas, e **"era" está dentro do nome**,
    ligando a marca ao jogo ("estratégia por eras", "uma era de cada vez"). Não achei jogo, app ou marca de jogos com
@@ -127,7 +137,7 @@ Todos cabem no ícone (≤ 12 caracteres) e nenhum dos candidatos novos tem acen
 
 **Não recomendo** Era Empires nem Imperia (conflito alto), e não recomendo manter Impérios/Empires como marca.
 
-### Formato do título da loja (marca + palavras de busca) para Eravia
+### Formato do título da loja (marca + palavras de busca) para Eravia — histórico; versão atual em `docs/ficha-loja.md`
 
 O Google Play lê o título, a descrição curta e a descrição longa para a busca; o título tem até 30 caracteres e não
 pode ter "melhor", "grátis", "#1" etc. ([ajuda do Play Console](https://support.google.com/googleplay/android-developer/answer/13393723?hl=en)).
@@ -147,6 +157,8 @@ Evitar juntar "Age" e "Empires" (marca da Microsoft).
 Os títulos de en/it/de/fr devem ser revistos pelo `tradutor` (glossário de `docs/idiomas.md`).
 
 ### Palavras de busca por idioma
+
+> Esta lista continua válida para Eracrest e foi copiada, revista, para `docs/ficha-loja.md`.
 
 **Não há volume oficial de busca no Google Play**; ferramentas como AppTweak/AppFollow só dão estimativas relativas
 ([AppTweak](https://www.apptweak.com/en/aso-blog/play-store-keyword-research)). Os termos abaixo são os que guias de
@@ -168,7 +180,9 @@ Cuidado: o jogo é **por eras** (cada era o jogador divide o ouro e dá ordens);
 o `game-designer` deve confirmar. Usar "offline" só quando a versão Android funcionar sem internet de fato (hoje o
 jogo é uma página web; o `arquiteto` confirma).
 
-## 4. Ficha da loja em pt-BR (rascunho para o tradutor)
+## 4. Ficha da loja em pt-BR (rascunho de 23/11/2026 — histórico)
+
+> **Substituído por `docs/ficha-loja.md`** (mesmo texto, com Eracrest no lugar de Eravia e pontos a confirmar).
 
 **Título:** Eravia: Estratégia por Eras (27)
 
@@ -201,18 +215,18 @@ Pontos a confirmar antes de usar: "cerca de 12 minutos" vem da estimativa do `ga
 decisões de 22/11/2026); "de 1 a 3 rivais" é o que a tela de Nova partida mostra hoje; incluir "funciona sem internet"
 só quando o app Android estiver pronto. Não há menção a multijogador, compras nem anúncios.
 
-## 5. Outros pontos
+## 5. Outros pontos (23/11/2026; atualizado para Eracrest em 03/12/2026)
 
 - **Nome do pacote Android**: não pode mudar depois da 1.ª publicação (nem na trilha de teste interno). Decidir a
-  marca **antes** de criar o app no Play Console e usar `com.<estudio>.eravia` (ou o finalista escolhido). O
+  marca **antes** de criar o app no Play Console e usar `com.<estudio>.eracrest`. O
   `package.json` (`"name": "imperios"`) e as chaves de save (`imperios-…`) são internos e podem ficar como estão.
-- **Redes sociais e domínio**: não verificados. Sugestão de verificação manual: eravia.app, eravia.game, playeravia.com;
-  @eravia / @eraviagame no Instagram, TikTok, YouTube e X.
-- **Próximos passos se o usuário escolher**: registrar a decisão em `docs/decisoes.md`; `tradutor` troca
+- **Redes sociais e domínio**: domínios de Eracrest na seção 9; redes sociais e lojas na seção 10 e no checklist de
+  `docs/ficha-loja.md` (@eracrest; reservas @eracrestgame / @playeracrest).
+- **Próximos passos (nome escolhido: Eracrest)**: registrar a decisão em `docs/decisoes.md`; `tradutor` troca
   `app.title`/`app.tabTitle`/`tut.invite.title` e revisa a ficha; `arquiteto` troca o título da aba, ícone e
   `package.json` (se quiser); `mobile-ux` ajusta o tamanho do nome na tela inicial; consulta jurídica antes do registro.
 
-## 6. Domínios de Eravia e Arvela (verificados em 23/11/2026)
+## 6. Domínios de Eravia e Arvela (verificados em 23/11/2026 — histórico)
 
 Método: DNS público (`dns.google`, registro NS) para todas as extensões e RDAP oficial do registro para .com, .net,
 .app, .dev, .com.br e .fr. "Livre" = o DNS diz que o domínio não existe **e**, quando há RDAP, o registro responde 404.
@@ -254,7 +268,7 @@ registrador antes de comprar. Não verifiquei preço nem se os ocupados estão �
 - Se escolher Eravia, vale **registrar logo** eravia.app, eravia.game e eravia.com.br (e talvez playeravia.com),
   antes de anunciar o nome. A compra é com você — não comprei nada.
 
-## 7. Alternativas parecidas com Eravia (pesquisadas em 23/11/2026)
+## 7. Alternativas parecidas com Eravia (pesquisadas em 23/11/2026 — histórico)
 
 Objetivo: manter o som e o "Era-" de Eravia, mas achar um nome com **.com livre**. Testei cerca de 45 nomes no DNS
 público e no RDAP do .com, e pesquisei na web os que sobraram. Bases de marcas e lojas continuam não verificadas
@@ -285,7 +299,7 @@ diretamente (bloqueadas): é preciso confirmar antes de decidir.
   (8 letras contra 6), mas ainda cabe no ícone.
 - **Eravantis** é a mais épica e também está livre; o nome é um pouco mais longo.
 - **Eravoria** soa muito bem, mas o Aevoria (mesmo gênero) é um risco.
-- Próximo passo: o usuário escolher entre **Eravia, Eravalia e Eravantis**; depois buscar à mão na Play Store, App Store e nas
+- (Na época) próximo passo: o usuário escolher entre **Eravia, Eravalia e Eravantis**; depois buscar à mão na Play Store, App Store e nas
   bases de marcas (INPI, EUIPO, USPTO), e registrar os domínios antes de anunciar.
 
 ## 8. Nomes com base no inglês (pesquisados em 03/12/2026)
@@ -315,13 +329,14 @@ os idiomas. Testei 74 combinações no RDAP do .com e no DNS público (.app, .ga
 
 - en: "Eracrest: Empire Strategy" (25) · pt: "Eracrest: Estratégia por Eras" (29) · it: "Eracrest: Strategia di Imperi" (29)
 - de: "Eracrest: Strategiespiel" (24) · fr: "Eracrest : Stratégie d'Empire" (29) · es: "Eracrest: Estrategia de Imperios" (32 → usar "Eracrest: Estrategia" (20))
+- Versão revista, com contagem conferida, em `docs/ficha-loja.md`.
 
 ### Conclusão
 
 - **Eracrest** é a melhor com base no inglês: tem sentido claro em inglês (o maior mercado), é fácil de pronunciar nas
   outras línguas, tem o .com livre e não tem conflito encontrado.
 - Comparação com os anteriores: **Eravalia** soa mais latino e suave; **Eracrest** soa mais forte e "internacional".
-  Finalistas sugeridos agora: **Eracrest, Eravalia, Eravia**.
+  Finalistas sugeridos em 03/12/2026: **Eracrest, Eravalia, Eravia**. **O usuário escolheu Eracrest** (seção 10).
 
 ## 9. Domínios de Eracrest (verificados em 03/12/2026)
 
@@ -339,7 +354,35 @@ Eravia nem Arvela. Se for o escolhido, registrar o quanto antes, nesta ordem: **
 **eracrest.app**, **eracrest.game**; opcionais: eracrest.io, eracrest.eu, eracrest.de, eracrest.fr, eracrest.it
 (proteção nos mercados dos idiomas do jogo). Preços não consultados; nada foi comprado.
 
-## Fontes (consultadas em 23/11/2026)
+## 10. Recomendação final: Eracrest (03/12/2026)
+
+**Decidido pelo usuário em 03/12/2026** (ver `docs/decisoes.md`). Eravia, Eravalia, Eravantis, Arvela, Imperalba e os
+demais ficam só como histórico.
+
+Por que Eracrest:
+- **Uma marca só, igual em todos os idiomas** (sem tradução): mais forte, mais fácil de proteger e de achar pelo nome.
+  O tema fica claro pelas palavras de busca traduzidas no título da loja ("Eracrest: Estratégia por Eras").
+- **"Era" dentro do nome** (liga ao jogo e à frase "Uma era de cada vez") + *crest* (brasão; topo da colina): combina
+  com bandeiras, heráldica e a fonte Marcellus SC (ERACREST).
+- 8 letras, sem acento: cabe no ícone e deixa 20 caracteres no título da loja.
+- **Todos os domínios testados livres**, inclusive .com e .com.br (seção 9), o que Eravia e Arvela não tinham.
+- Nenhum jogo, app ou marca de jogos com esse nome encontrado (verificação abaixo).
+
+### Verificação de 03/12/2026 (busca na web)
+
+| O quê | Resultado |
+|---|---|
+| "Eracrest" na web | Só empresas de **construção civil**: Eracrest Limited (Manchester, Reino Unido, **dissolvida em 2019**; [The Gazette](https://www.thegazette.co.uk/company/09624015), [bizdb](https://www.bizdb.co.uk/company/eracrest-limited-09624015/)) e Eracrest Developments Ltd (Wicklow, Irlanda, ativa; [SoloCheck](https://www.solocheck.ie/Irish-Company/Eracrest-Developments-Limited-602588)); e um hotel "EraCrest" em Bangalore, Índia. Outros ramos (não classes 9/41). |
+| Lojas (Play Store, App Store, Steam) pela busca na web | **Nenhum app ou jogo "Eracrest"** nem "Era Crest". Nomes parecidos só no estilo: Era Idle!, Era of Conquest: Kingdom, Era of Magic Wars, **Timecrest** ([App Store](https://apps.apple.com/bz/app/timecrest/id1027546326), jogo narrativo, outro gênero). |
+| Marcas (busca na web, Justia) | Nenhuma marca "Eracrest" encontrada. |
+| Redes sociais (@eracrest) | **Nenhum perfil encontrado** pela busca na web em Instagram, TikTok, YouTube, X. |
+| Busca direta nas lojas, nas redes e nas bases oficiais (INPI, EUIPO, USPTO, WIPO) | **Bloqueada nesta sessão** (o proxy não deixa acessar play.google.com, itunes.apple.com, store.steampowered.com, instagram, tiktok, youtube, x.com, reddit, bsky). **Nada foi confirmado como livre numa fonte oficial**: conferir à mão (checklist em `docs/ficha-loja.md`). |
+
+**Risco de marca (primeira triagem, não sou advogado): baixo**, a confirmar nas bases oficiais e com consulta jurídica
+(classes 9 e 41) antes do registro. Atenção a "Crest" (marca de pasta de dente da P&G): ramo diferente, mas é uma
+marca famosa; vale citar na consulta jurídica.
+
+## Fontes (consultadas em 23/11/2026; seção 10 em 03/12/2026)
 
 - Lojas: [Empires Rise – Google Play](https://play.google.com/store/apps/details?id=com.oceanview.empiresrise&gl=US),
   [Empires & Puzzles – Google Play](https://play.google.com/store/apps/details?id=com.smallgiantgames.empires),
@@ -372,3 +415,10 @@ Eravia nem Arvela. Se for o escolhido, registrar o quanto antes, nesta ordem: **
   Erevael (página na Steam, achada na busca; link exato não confirmado), [Aevoria (ModDB)](https://www.moddb.com/games/aevoria),
   [Eravant (CB Insights)](https://www.cbinsights.com/company/eravant), [Ervália (Wikipedia)](https://en.wikipedia.com/wiki/Erv%C3%A1lia).
 - Nomes em inglês (03/12/2026): Erastorm (itch.io, gleenxstudio) — https://gleenxstudio.itch.io/erastorm-ep1-sandstorm/community
+- Verificação de Eracrest (03/12/2026): [Eracrest Limited – The Gazette](https://www.thegazette.co.uk/company/09624015),
+  [Eracrest Limited – bizdb](https://www.bizdb.co.uk/company/eracrest-limited-09624015/),
+  [Eracrest Developments – SoloCheck](https://www.solocheck.ie/Irish-Company/Eracrest-Developments-Limited-602588),
+  [Eracrest Developments – Creditsafe](https://www.creditsafe.com/business-index/en-lu/company/eracrest-developments-limited-ie01169325),
+  [Timecrest – App Store](https://apps.apple.com/bz/app/timecrest/id1027546326),
+  [Era Idle! – App Store](https://apps.apple.com/us/app/era-idle/id1637236297),
+  [Era of Conquest: Kingdom – App Store](https://apps.apple.com/ph/app/id1634389457?l=en-gb).
