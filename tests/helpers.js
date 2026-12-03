@@ -1,4 +1,4 @@
-// Utilitários comuns da suíte de testes automáticos do Impérios.
+// Utilitários comuns da suíte de testes automáticos do Eracrest.
 // Usa o Playwright já instalado (local ou global). Não descarrega navegadores.
 "use strict";
 const path = require("node:path");

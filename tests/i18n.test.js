@@ -44,7 +44,7 @@ test("t(): marcadores, plural por idioma, reserva em pt-BR e chave sem texto", a
   assert.equal(m.t("format.gold"), "{n} de ouro", "marcador sem valor fica como está");
   // Chave que falta no inglês usa o pt-BR; chave que não existe devolve a própria chave e é anotada.
   await m.setLanguage("en", { persist: false });
-  assert.equal(m.t("app.title"), "EMPIRES");
+  assert.equal(m.t("app.title"), "ERACREST");
   m.DICTIONARIES["pt-BR"]["test.soPtBr"] = "Só em pt-BR";
   assert.equal(m.t("test.soPtBr"), "Só em pt-BR", "chave que falta no inglês usa o pt-BR");
   delete m.DICTIONARIES["pt-BR"]["test.soPtBr"];
@@ -80,6 +80,22 @@ test("números por idioma; o pt-BR continua igual ao formato de sempre (1.234,5)
   assert.equal(formatNumber(NaN, 1, "en"), "—");
 });
 
+test("nome do jogo igual em todos os idiomas (decisão de 03/12/2026): app.title ERACREST, app.tabTitle Eracrest, convite do tutorial", async () => {
+  const { DICTIONARIES, SUPPORTED_LANGUAGES } = await i18n();
+  const invite = {
+    "pt-BR": "Primeira vez em Eracrest?", "pt-PT": "Primeira vez em Eracrest?", en: "First time in Eracrest?",
+    it: "Prima volta in Eracrest?", de: "Zum ersten Mal bei Eracrest?", fr: "Première fois dans Eracrest\u202F?",
+  };
+  assert.deepEqual(Object.keys(DICTIONARIES).sort(), SUPPORTED_LANGUAGES.map((l) => l.code).sort());
+  for (const [code, dict] of Object.entries(DICTIONARIES)) {
+    assert.equal(dict["app.title"], "ERACREST", `app.title (${code})`);
+    assert.equal(dict["app.tabTitle"], "Eracrest", `app.tabTitle (${code})`);
+    assert.equal(dict["tut.invite.title"], invite[code], `tut.invite.title (${code})`);
+    const old = Object.entries(dict).filter(([, v]) => typeof v === "string" && /IMP[EÉ]RIOS|\bEMPIRES\b|\bIMPERI(EN)?\b|Imp[eé]rios\b|\bImperien\b/.test(v));
+    assert.deepEqual(old, [], `nome antigo do jogo no dicionário ${code}`);
+  }
+});
+
 test("dicionários: só chaves do pt-BR e os mesmos marcadores {…}; módulos de idioma entram na versão do jogador", async () => {
   const { DICTIONARIES, SUPPORTED_LANGUAGES } = await i18n();
   assert.deepEqual(Object.keys(DICTIONARIES).sort(), SUPPORTED_LANGUAGES.map((l) => l.code).sort());
@@ -109,8 +125,8 @@ after(async () => browser && browser.close());
 const langOf = (page) => page.evaluate(() => ({ lang: getLanguage(), html: document.documentElement.lang, title: document.getElementById("homeTitle").textContent, tab: document.title, source: languageSource }));
 
 test("idioma padrão pelo idioma do aparelho (navigator.languages)", async () => {
-  const cases = [["pt-BR", "pt-BR", "IMPÉRIOS"], ["en-US", "en", "EMPIRES"], ["pt-PT", "pt-PT", "IMPÉRIOS"], ["it-IT", "it", "IMPERI"],
-    ["de-DE", "de", "IMPERIEN"], ["fr-CA", "fr", "EMPIRES"], ["es-ES", "pt-BR", "IMPÉRIOS"], ["pt-AO", "pt-BR", "IMPÉRIOS"]];
+  const cases = [["pt-BR", "pt-BR", "ERACREST"], ["en-US", "en", "ERACREST"], ["pt-PT", "pt-PT", "ERACREST"], ["it-IT", "it", "ERACREST"],
+    ["de-DE", "de", "ERACREST"], ["fr-CA", "fr", "ERACREST"], ["es-ES", "pt-BR", "ERACREST"], ["pt-AO", "pt-BR", "ERACREST"]];
   for (const [locale, want, title] of cases) {
     const { context, page, errors } = await openGame(browser, { contextOptions: { locale } });
     const got = await langOf(page);
@@ -127,7 +143,7 @@ test("?lang=xx escolhe o idioma só nesta abertura (não grava); código inváli
   {
     const { context, page, errors } = await openGame(browser, { query: "?lang=de" });
     const got = await langOf(page);
-    assert.deepEqual([got.lang, got.html, got.title, got.tab, got.source], ["de", "de", "IMPERIEN", "Imperien", "url"]);
+    assert.deepEqual([got.lang, got.html, got.title, got.tab, got.source], ["de", "de", "ERACREST", "Eracrest", "url"]);
     assert.equal(await page.evaluate((k) => localStorage.getItem(k), LANG_KEY), null);
     assert.deepEqual(errors, []);
     await context.close();
@@ -167,7 +183,7 @@ test("setLanguage grava a escolha no aparelho (fora do save), redesenha e não m
     const ok = await setLanguage("de");
     return { ok, events, renders, lang: getLanguage(), html: document.documentElement.lang, title: document.getElementById("homeTitle").textContent, back: document.getElementById("setupBack").getAttribute("aria-label") };
   });
-  assert.deepEqual(out, { ok: true, events: 1, renders: 1, lang: "de", html: "de", title: "IMPERIEN", back: "Zurück" });
+  assert.deepEqual(out, { ok: true, events: 1, renders: 1, lang: "de", html: "de", title: "ERACREST", back: "Zurück" });
   const after = await page.evaluate((k) => ({ state: JSON.stringify(state), save: localStorage.getItem(k) }), SAVE_KEY);
   assert.equal(after.state, before.state, "trocar o idioma mudou a partida");
   assert.equal(after.save, before.save, "trocar o idioma regravou o save");
@@ -186,7 +202,7 @@ test("setLanguage grava a escolha no aparelho (fora do save), redesenha e não m
   assert.equal(await page.evaluate(() => getLanguage()), "it");
   assert.equal(await page.evaluate((k) => localStorage.getItem(k), LANG_KEY), "de");
   // Voltar ao pt-BR restaura os textos de origem.
-  assert.equal(await page.evaluate(async () => { await setLanguage("pt-BR"); return document.getElementById("homeTitle").textContent + "|" + document.title; }), "IMPÉRIOS|Impérios");
+  assert.equal(await page.evaluate(async () => { await setLanguage("pt-BR"); return document.getElementById("homeTitle").textContent + "|" + document.title; }), "ERACREST|Eracrest");
   assert.deepEqual(errors, []);
   await context.close();
 });

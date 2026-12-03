@@ -262,7 +262,7 @@ leem só o estado da partida (`src/app/medals.js`, sem tela); a arte, os avisos 
 index.html            versão do jogador (gerada a partir do dev.html)
 dev.html              versão de desenvolvimento (jogo + laboratórios)
 styles/               base.css (comum), game.css (jogo), screens.css (início, Nova partida, Como jogar), labs.css (só laboratórios)
-assets/fonts/         Marcellus SC (nome IMPÉRIOS e títulos) e a licença OFL.txt
+assets/fonts/         Marcellus SC (nome ERACREST e títulos) e a licença OFL.txt
 src/
   core/               regras do jogo: configuração, mapa, terrenos, economia, militar, eras, fim de partida (sem tela)
   ai/                 decisões e perfis das IAs (sem tela)
