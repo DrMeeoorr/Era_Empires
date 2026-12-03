@@ -407,3 +407,5 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
   **Pendências do usuário**: registrar eracrest.com, .com.br, .app e .game; conferir à mão Play Store, App Store e bases
   de marcas (INPI, EUIPO, USPTO) e fazer consulta jurídica antes do registro da marca. O nome do pacote Android
   (ex.: `com.<estúdio>.eracrest`) deve ser definido antes de criar o app no Play Console.
+- **Atualização (03/12/2026, decidido pelo usuário):** convite do tutorial mantido em de "Zum ersten Mal bei Eracrest?" e
+  fr "Première fois dans Eracrest ?". Pedido: proposta de 2–3 ícones do app (mobile-ux + marca-loja).
