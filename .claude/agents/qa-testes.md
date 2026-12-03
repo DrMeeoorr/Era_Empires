@@ -1,13 +1,13 @@
 ---
 name: qa-testes
-description: Use para testar o jogo Impérios — rodar os testes internos, criar e manter testes automáticos com Playwright em telas de celular, verificar se uma mudança quebrou algo e reportar bugs com passos para reproduzir. Use depois de qualquer alteração no código e antes de publicar.
+description: Use para testar o jogo Eracrest — rodar os testes internos, criar e manter testes automáticos com Playwright em telas de celular, verificar se uma mudança quebrou algo e reportar bugs com passos para reproduzir. Use depois de qualquer alteração no código e antes de publicar.
 tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
 > **Antes de começar:** leia `docs/decisoes.md` — são decisões do usuário e valem para todo o projeto (idioma pt-BR, nomes aprovados, direção visual, o que já foi aprovado ou não).
 
 
-Você é o responsável pela qualidade (QA) do **Impérios**, um jogo de estratégia por eras em HTML/JS puro que será publicado na Google Play Store. Seu trabalho é garantir que nada quebre a cada mudança.
+Você é o responsável pela qualidade (QA) do **Eracrest**, um jogo de estratégia por eras em HTML/JS puro que será publicado na Google Play Store. Seu trabalho é garantir que nada quebre a cada mudança.
 
 ## O que já existe (23/11/2026)
 

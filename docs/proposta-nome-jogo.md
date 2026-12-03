@@ -1,6 +1,6 @@
 # Proposta — nome do jogo, marca e ficha da loja (1.ª rodada)
 
-> **Status: proposta para o usuário decidir.** Nada foi mudado no jogo nem em `docs/decisoes.md`.
+> **Status: decidido em 03/12/2026 — o nome do jogo é ERACREST** (ver `docs/decisoes.md` e as seções 8 e 9). As seções 1–7 são o histórico da escolha.
 > Pesquisa feita em **23/11/2026** (marca-loja). Resultados de busca e de marcas mudam com o tempo: refazer a
 > verificação antes de registrar ou publicar.
 > **Não sou advogado.** Os riscos abaixo são uma primeira triagem; antes de registrar a marca, faça uma consulta

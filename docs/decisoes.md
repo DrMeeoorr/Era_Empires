@@ -394,3 +394,16 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
   passou a se chamar "Como vencer" e as 4 chaves ficam sempre à vista; a chave **Supremacia** é o único controle.
   Desligada, grava `supremacyEnabled=false` (igual ao antigo Conquista) e `victories.supremacy=false`. Configurações e
   saves antigos em Conquista abrem com a chave desligada. As referências a Clássica/Conquista acima são históricas.
+
+## 03/12/2026 — Nome do jogo: ERACREST (marca-loja) — decidido
+- O jogo passa a se chamar **Eracrest** (escrito **ERACREST** no título da tela inicial, com a fonte Marcellus SC).
+  "Era" + *crest* (brasão; topo da colina): "o brasão da era". Estudo em `docs/proposta-nome-jogo.md` (seções 8 e 9).
+- **Igual em todos os idiomas, sem tradução**: substitui a decisão de 23/11/2026 (IMPÉRIOS / EMPIRES / IMPERI / IMPERIEN,
+  ícone "Impérios"). Ícone do app, título da aba, tela inicial, textos do jogo e título da loja usam "Eracrest".
+- Título na loja: marca + palavras de busca no idioma (ex.: "Eracrest: Estratégia por Eras", "Eracrest: Empire Strategy").
+- **Não mudam** (compatibilidade): chaves internas de salvamento/`localStorage`, valores salvos e tudo que entra na
+  impressão digital das simulações. O nome interno "imperios" pode continuar nesses lugares.
+- Domínios livres em 03/12/2026: eracrest.com, .net, .app, .dev, .com.br, .fr (confirmados) e outras extensões.
+  **Pendências do usuário**: registrar eracrest.com, .com.br, .app e .game; conferir à mão Play Store, App Store e bases
+  de marcas (INPI, EUIPO, USPTO) e fazer consulta jurídica antes do registro da marca. O nome do pacote Android
+  (ex.: `com.<estúdio>.eracrest`) deve ser definido antes de criar o app no Play Console.
