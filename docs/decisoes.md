@@ -409,3 +409,9 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
   (ex.: `com.<estúdio>.eracrest`) deve ser definido antes de criar o app no Play Console.
 - **Atualização (03/12/2026, decidido pelo usuário):** convite do tutorial mantido em de "Zum ersten Mal bei Eracrest?" e
   fr "Première fois dans Eracrest ?". Pedido: proposta de 2–3 ícones do app (mobile-ux + marca-loja).
+
+## 03/12/2026 — Ícone do app: proposta B "Colina com estandarte" (mobile-ux) — escolhido pelo usuário
+- Ícone: topo de colina ao nascer do sol com estandarte vermelho e o "E" (letra da Marcellus SC em caminho), cores do
+  jogo, sem degradê. Propostas em `assets/icon/proposta/` (A brasão e C letra ficam como histórico).
+- Ponto de atenção levantado na proposta: em 48 px o "E" fica pequeno; ajustar a legibilidade na versão final.
+- A fazer: versão final (512×512 para a loja, camadas adaptativas de 108 dp, ícone monocromático do Android 13, favicon).
