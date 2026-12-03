@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108" role="img" aria-label="Eracrest (fundo)">
+<!-- Eracrest — ícone do app (proposta B "Colina com estandarte", versão final). Gerado por script; o "E" é a letra da Marcellus SC (OFL) engrossada e convertida em caminho. -->
+<!-- Ícone adaptativo: camada de FUNDO, 108×108 dp (só 72 dp aparecem; o resto é para o efeito de movimento). -->
+<rect width="108" height="108" fill="#2a2152"/>
+<circle cx="54" cy="70" r="31" fill="#7a3f55"/>
+<circle cx="54" cy="70" r="23" fill="#ffc861"/>
+<path d="M0 77L20 70.5 36 74.5 54 69 72 74.5 88 70 108 76V108H0Z" fill="#3a3466"/>
+<path d="M0 95Q28 89 40 82.5Q49 75.5 54 75Q59 75.5 68 82.5Q80 89 108 93V108H0Z" fill="#1d4a52"/>
+</svg>

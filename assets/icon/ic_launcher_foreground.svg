@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108" role="img" aria-label="Eracrest (frente)">
+<!-- Eracrest — ícone do app (proposta B "Colina com estandarte", versão final). Gerado por script; o "E" é a letra da Marcellus SC (OFL) engrossada e convertida em caminho. -->
+<!-- Ícone adaptativo: camada da FRENTE, 108×108 dp, fundo transparente; tudo dentro do círculo seguro de 66 dp. -->
+<path d="M52.7 25L55.3 25L55.3 76L52.7 76Z" fill="#efe3c2"/>
+<path d="M37.5 28.4H70.5V73L54 65.5L37.5 73Z" fill="#c0414f" stroke="#7d2232" stroke-width=".9" stroke-linejoin="round"/>
+<rect x="36.6" y="26.2" width="34.8" height="2.4" rx="1.2" fill="#efe3c2"/>
+<circle cx="54" cy="24.2" r="2.5" fill="#f4bd50"/>
+<path d="M51.75 47.23L59 47.91L59.58 47.7L59.95 47.21L60.64 43.95L60.48 43.36L60.2 43.05L59.83 42.87L51.75 43.42L51.75 34.7L60.54 35.23L61.1 34.99L61.43 34.52L62.46 31.68L62.45 31.26L62.15 30.72L61.8 30.49L46.25 30.74L45.71 31.03L45.4 31.56L45.94 39.62L45.39 60.55L45.67 61.1L46.01 61.34L46.46 61.43L61.08 61.59L61.65 61.35L61.92 61.03L62.04 60.69L62.63 57.26L62.55 56.86L62.32 56.51L61.78 56.21L61.26 56.22L52.44 57.47L51.75 57.48Z" fill="#ffe3a1"/>
+</svg>
