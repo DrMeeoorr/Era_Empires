@@ -240,6 +240,11 @@ html.game-fit .map{width:min(100cqw - 2px,(100cqh - 2px)*1.75);height:max(205px,
 @media (max-height:700px){html.game-fit .legend{margin-top:3px}html.game-fit .hud{margin-bottom:3px}}
 .map .territory .rname{font-size:clamp(8.5px,calc(3.95cqi - 1.84px),14px)}
 html.game-fit .map .territory{height:auto;min-height:0}
+/* Jogador eliminado (tela sem rolagem): aviso compacto e mapa só de consulta (sem ataques), que pode encolher para o aviso caber. */
+html.game-fit #resultBanner.notice{margin:0 0 6px;padding:6px 10px;font-size:13px;line-height:1.3}
+html.game-fit.player-out .map-box{min-height:132px}
+@media (max-height:700px){html.game-fit #resultBanner.notice{font-size:12.5px}}
+html.game-fit.player-out .map{height:min(100cqh - 2px,(100cqw - 2px)*.75);grid-template-rows:repeat(4,minmax(0,1fr))}
 .map-art .relief{opacity:.5}
 /* ===== UX Fase 3: resumo da era (tela cheia depois de "Concluir era") ===== */
 .modal-back.sum-back{padding:0;background:#070d18;align-items:stretch}

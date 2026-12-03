@@ -110,6 +110,7 @@ export function resultSummary(s=state){
 export function renderResult(){
  const s=state,b=$("resultBanner"),scr=$("resultScreen"),r=s.result;
  document.documentElement.classList.toggle("result-open",!!r);
+ document.documentElement.classList.toggle("player-out",!r&&!P(s).active);
  if(!r){scr.hidden=true;scr.innerHTML="";if(!P(s).active){b.className="notice error";b.innerHTML=t("end.banner",{era:escapeHtml(P(s).eliminatedEra)})}else{b.className="hidden";b.innerHTML=""}return}
  b.className="hidden";b.innerHTML="";
  const sm=resultSummary(s),max=Math.max(1,...sm.rows.map(x=>PTS(x.score)));

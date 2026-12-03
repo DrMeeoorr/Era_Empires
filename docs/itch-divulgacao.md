@@ -14,8 +14,6 @@ Convenções deste documento:
 - **Marcadores que ainda faltam preencher** (não publicar com eles):
   - **[NOME DO JOGO]** — nome do jogo e título da página: **PENDENTE** (o nome ainda está sendo decidido).
   - **[endereço]** — endereço da página no itch (`<perfil>.itch.io/[endereço]`): **PENDENTE**, depende do nome.
-  - **"cerca de 15 minutos" / "about 15 minutes"** — duração anunciada, aprovada em 03/12/2026 a partir da
-    cronometragem do qa-testes (`docs/duracao-partida.md`).
   - **[frase do tradutor — it/de/fr]** — frases curtas em italiano, alemão e francês, a escrever pelo agente `tradutor`.
 - Toda ação externa (deixar a página pública, postar devlog, postar no fórum do itch, inscrever em jam, postar no
   Reddit) **só acontece com aprovação explícita do usuário**.

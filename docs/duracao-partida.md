@@ -104,6 +104,8 @@ Depois do último passo, a partida do tutorial continua (não foi medida).
 
 **Depois de ser eliminado, em telas baixas, o mapa fica por cima da legenda e da linha "Militar".**
 
+- **Corrigido (03/12/2026, mobile-ux):** com o jogador eliminado, o aviso fica compacto (12,5–13 px, menos margem) e o mapa, que passa a ser só de consulta, pode encolher (classe `player-out`, `styles/game.css` e `src/ui/panels.js`); mapa, legenda e "Militar" cabem em 360×640, Galaxy S9+ e Pixel 7, em todos os idiomas.
+
 - O que acontece: com o aviso "Você foi eliminado na era N…" no topo, o mapa desce ~100 px mas o cartão do mapa não
   cresce; o desenho do mapa passa do cartão e cobre a legenda (Você · Rubro · Ocre · Anil) e a linha
   "Militar · curto prazo" (o botão **Planos ▾** fica coberto pelo mapa).
