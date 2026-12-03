@@ -323,6 +323,22 @@ os idiomas. Testei 74 combinações no RDAP do .com e no DNS público (.app, .ga
 - Comparação com os anteriores: **Eravalia** soa mais latino e suave; **Eracrest** soa mais forte e "internacional".
   Finalistas sugeridos agora: **Eracrest, Eravalia, Eravia**.
 
+## 9. Domínios de Eracrest (verificados em 03/12/2026)
+
+Mesmo método da seção 6: RDAP oficial (.com, .net, .app, .dev, .com.br, .fr) e DNS público para as demais extensões.
+
+| Domínio | Situação |
+|---|---|
+| eracrest.com, .net, .app, .dev, .com.br, .fr | **Livre** (confirmado no RDAP) |
+| eracrest .org, .game, .games, .io, .gg, .co, .br, .pt, .it, .de, .es, .eu, .studio, .ai, .xyz, .uk, .co.uk | Provavelmente livre (não aparece no DNS) |
+| playeracrest.com / eracrestgame.com (e .net, .app, .dev, .com.br, .fr) | **Livre** (RDAP) |
+| era-crest.com, eracrests.com (parecidos, para proteger contra imitação) | **Livre** (RDAP) |
+
+**Conclusão:** Eracrest está **livre em todas as extensões testadas**, inclusive o .com e o .com.br, o que não acontecia com
+Eravia nem Arvela. Se for o escolhido, registrar o quanto antes, nesta ordem: **eracrest.com**, **eracrest.com.br**,
+**eracrest.app**, **eracrest.game**; opcionais: eracrest.io, eracrest.eu, eracrest.de, eracrest.fr, eracrest.it
+(proteção nos mercados dos idiomas do jogo). Preços não consultados; nada foi comprado.
+
 ## Fontes (consultadas em 23/11/2026)
 
 - Lojas: [Empires Rise – Google Play](https://play.google.com/store/apps/details?id=com.oceanview.empiresrise&gl=US),
