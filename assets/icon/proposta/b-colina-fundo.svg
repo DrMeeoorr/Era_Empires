@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108" role="img" aria-label="Eracrest — proposta B (fundo)">
+<!-- Fundo do ícone adaptativo: 108×108 dp. -->
+<rect width="108" height="108" fill="#2a2152"/>
+  <circle cx="54" cy="66" r="25" fill="#7a3f55"/>
+  <circle cx="54" cy="66" r="19" fill="#ffc861"/>
+  <circle cx="54" cy="66" r="13" fill="#ffe3a1"/>
+  <path d="M0 74L20 66 36 71 54 64 72 70 88 65 108 71V108H0Z" fill="#3a3466"/>
+  <path d="M0 83L24 76 40 80 60 75 80 81 108 76V108H0Z" fill="#2a3a5e"/>
+  <path d="M0 94Q28 88 40 81Q49 72.5 54 71.6Q59 72.5 68 81Q80 88 108 92V108H0Z" fill="#1d4a52"/>
+  <path d="M0 101L38 95 70 99 108 94V108H0Z" fill="#15323f"/>
+</svg>

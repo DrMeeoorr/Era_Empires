@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108" role="img" aria-label="Eracrest — proposta C (frente)">
+<!-- Frente do ícone adaptativo: 108×108 dp; desenho dentro do círculo seguro de 66 dp. "E" da Marcellus SC (OFL). -->
+<circle cx="54" cy="54" r="27" fill="none" stroke="#0d1b31" stroke-width="2.6"/>
+  <circle cx="54" cy="54" r="23" fill="none" stroke="#0d1b31" stroke-width=".9"/>
+  <g fill="#0d1b31"><path d="M54 24l2.2 3-2.2 3-2.2-3z"/><path d="M54 78l2.2 3-2.2 3-2.2-3z"/><path d="M24 54l3-2.2 3 2.2-3 2.2z"/><path d="M78 54l3-2.2 3 2.2-3 2.2z"/></g>
+  <path transform="translate(43.9753 67.8464) scale(0.0192 -0.0192)" fill="#0d1b31" stroke="#0d1b31" stroke-width="44" stroke-linejoin="round" d="M143 1434Q268 1434 391.5 1435.0Q515 1436 618.0 1437.5Q721 1439 794.0 1442.0Q867 1445 893 1450L844 1317Q811 1326 767 1333Q729 1339 674.5 1344.5Q620 1350 549 1350Q525 1350 491.5 1348.5Q458 1347 427 1345Q391 1343 354 1341V795Q457 796 540.0 801.0Q623 806 681 811Q749 817 801 825L770 680Q701 689 629 697Q567 704 494.0 709.5Q421 715 354 715V88Q472 88 571.0 98.0Q670 108 744 121Q830 135 901 154L872 -8Q860 -7 836.0 -6.0Q812 -5 782.5 -4.0Q753 -3 720.5 -2.5Q688 -2 659.0 -1.5Q630 -1 607.5 -0.5Q585 0 575 0H143V4Q149 25 154.5 56.0Q160 87 164.0 133.0Q168 179 170.0 242.5Q172 306 172 391V1042Q172 1127 170.0 1190.5Q168 1254 164.0 1300.5Q160 1347 154.5 1378.0Q149 1409 143 1430V1434Z"/>
+</svg>
