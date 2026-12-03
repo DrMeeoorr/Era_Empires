@@ -1,8 +1,8 @@
 // Dicionário fr — francês (tratamento por "vous"). Mesmas chaves do pt-BR.js (o que faltar aparece em pt-BR).
 // Espaço fino ( ) antes de : ; ! ? % e dentro de « ». Glossário em docs/idiomas.md (Or, Force, Ouvrages, Science, ère…).
 export const DICT_FR={
- "app.title":"EMPIRES",
- "app.tabTitle":"Empires",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"Une ère à la fois",
  "common.back":"Retour",
  "common.rivals":{one:"{n} rival",other:"{n} rivaux"},
@@ -553,7 +553,7 @@ export const DICT_FR={
  "medals.earnedMany":"Obtenues",
  "medals.aria":"Médailles : {count}",
  // ── Tutorial ──
- "tut.invite.title":"Première fois dans Empires ?",
+ "tut.invite.title":"Première fois dans Eracrest ?",
  "tut.invite.text":"Apprenez en jouant une partie guidée. Vous pouvez arrêter quand vous voulez.",
  "tut.invite.steps":"5 étapes",
  "tut.invite.time":"environ 2 min",

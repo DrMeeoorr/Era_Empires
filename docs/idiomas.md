@@ -1,4 +1,4 @@
-# Idiomas do Impérios
+# Idiomas do Eracrest
 
 Regras de idioma da interface do jogador e glossário-base. Decisão registrada em `docs/decisoes.md` (23/11/2026).
 O agente `tradutor` mantém este arquivo (glossário) e os dicionários; o `mobile-ux` cria o seletor de idioma.
@@ -89,7 +89,8 @@ tutorial, Como jogar, relatórios, medalhas, nomes mostrados das dificuldades/es
 | **Regiões** (Arvela … Zênite) | **Iguais em todos os idiomas**, inclusive a grafia (Zênite também em pt-PT). | São nomes inventados de lugares; mudar quebraria a memória do mapa entre idiomas, capturas e conversas entre jogadores, e não há tradução "certa". |
 | **Rivais** (Rubro, Ocre, Anil, Violeta, Turquesa) | **Traduzidos como cores** (tabela abaixo). Símbolos ▲ ● ◆ ■ ✚ iguais. | O nome é a cor da bandeira: em outro idioma "Rubro" não diria nada; a cor traduzida mantém a ligação nome ↔ cor que foi o motivo da escolha (Opção A "Cores"). No save fica o nome pt-BR (chave); a tradução é só na exibição. |
 | **"Você"** (o jogador ★) | **Traduzido**. | É um pronome, não um nome. |
-| **IMPÉRIOS** (nome do jogo) | **Traduzido**: EMPIRES (en, fr), IMPÉRIOS (pt-PT), IMPERI (it), IMPERIEN (de). | É uma palavra comum, não uma marca registrada; o jogador deve entender o nome na loja e na tela inicial. A Play Store aceita título por idioma na ficha da loja. A fonte Marcellus SC tem todos os caracteres. Em alemão, "Imperien" (plural de Imperium) é reconhecível e curto, e evita o ambíguo "Reiche" (= "os ricos"). *Ponto a confirmar antes da publicação*: o nome do app instalado (ícone) é único por pacote; se o usuário quiser um só nome de app, usar "Impérios" no ícone e o nome traduzido só dentro do jogo e na ficha da loja. |
+| **Eracrest** (nome do jogo) | **Igual em todos os idiomas, sem tradução** (decisão de 03/12/2026): "ERACREST" no título da tela inicial (`app.title`), "Eracrest" no título da aba (`app.tabTitle`), no ícone do app, nos textos do jogo (ex.: `tut.invite.title`) e na loja. Gramática: pt "Primeira vez em Eracrest?", en "First time in Eracrest?", it "Prima volta in Eracrest?", de "Zum ersten Mal bei Eracrest?", fr "Première fois dans Eracrest ?". | É uma marca (nome inventado: "Era" + *crest*), não uma palavra comum; um só nome facilita loja, ícone e conversa entre jogadores. Na ficha da loja vai marca + palavras de busca no idioma (ex.: "Eracrest: Empire Strategy"). A palavra "império(s)" continua traduzida quando é o império do jogador ou dos rivais ("seu império", "último império"). Chaves internas, valores salvos e `localStorage` ("imperios…") não mudam. |
+| ~~IMPÉRIOS (nome do jogo)~~ *(histórico, substituído em 03/12/2026 pela linha acima)* | ~~Traduzido: EMPIRES (en, fr), IMPÉRIOS (pt-PT), IMPERI (it), IMPERIEN (de); ícone do app "Impérios".~~ | Regra de 23/11/2026, não vale mais. |
 
 Nomes dos rivais (revisado pelo tradutor em 23/11/2026; em uso nos dicionários):
 
@@ -216,6 +217,7 @@ fr "1er/2e". Em fr usa-se espaço fino (`\u202f`) antes de `: ; ! ? %` e dentro 
 3. de **"Forscher"** para o estilo Científico: mantido.
 4. Domínio em alemão: **"Gebietsherrschaft"** ("Sieg durch Gebietsherrschaft!"); Supremacia continua **"Vormacht"**.
 5. pt-PT: mantidos **"Classificação"** e o tratamento impessoal.
-6. Nome do jogo traduzido por idioma (EMPIRES, IMPÉRIOS, IMPERI, IMPERIEN); o **ícone do app fica "Impérios"**.
+6. ~~Nome do jogo traduzido por idioma (EMPIRES, IMPÉRIOS, IMPERI, IMPERIEN); o ícone do app fica "Impérios".~~
+   *Substituído em 03/12/2026*: o nome é **Eracrest**, igual em todos os idiomas (ver tabela de nomes próprios).
 7. Medalhas: mantida a tradução pelo sentido.
 8. Dicas dos terrenos adaptadas e regiões com o nome original: sem mudança.

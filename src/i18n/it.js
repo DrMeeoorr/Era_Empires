@@ -1,8 +1,8 @@
 // Dicionário it — italiano (tratamento por "tu", tom de jogo). Mesmas chaves do pt-BR.js (o que faltar aparece em pt-BR).
 // Glossário em docs/idiomas.md (Oro, Forza, Opere, Scienza, era, regione, rivale, Dominio, Supremazia, Classica…).
 export const DICT_IT={
- "app.title":"IMPERI",
- "app.tabTitle":"Imperi",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"Un'era alla volta",
  "common.back":"Indietro",
  "common.rivals":{one:"{n} rivale",other:"{n} rivali"},
@@ -553,7 +553,7 @@ export const DICT_IT={
  "medals.earnedMany":"Conquistate",
  "medals.aria":"Medaglie: {count}",
  // ── Tutorial ──
- "tut.invite.title":"Prima volta in Imperi?",
+ "tut.invite.title":"Prima volta in Eracrest?",
  "tut.invite.text":"Impara giocando una partita guidata. Puoi uscire quando vuoi.",
  "tut.invite.steps":"5 passi",
  "tut.invite.time":"circa 2 min",

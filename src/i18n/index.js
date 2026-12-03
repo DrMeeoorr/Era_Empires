@@ -102,7 +102,7 @@ function fill(s,params,lang){
  });
 }
 
-/* HTML estático: <h1 data-i18n="app.title">IMPÉRIOS</h1> troca o texto; data-i18n-html troca o HTML (só textos
+/* HTML estático: <h1 data-i18n="app.title">ERACREST</h1> troca o texto; data-i18n-html troca o HTML (só textos
    dos dicionários, nunca dados do jogador); data-i18n-attr="aria-label:setup.back;title:setup.backHint" troca atributos.
    O texto escrito no HTML é o pt-BR (o jogo abre bem mesmo antes de o JS correr). */
 export function applyI18n(root=typeof document!=="undefined"?document:null){

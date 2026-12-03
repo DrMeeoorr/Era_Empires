@@ -1,8 +1,8 @@
 // Dicionário pt-PT — português de Portugal. Mesmas chaves do pt-BR.js (o que faltar aparece em pt-BR).
 // "ecrã", "Toque num…", "guardar", tratamento por "você"/impessoal, sem gerúndio contínuo. Glossário em docs/idiomas.md.
 export const DICT_PT_PT={
- "app.title":"IMPÉRIOS",
- "app.tabTitle":"Impérios",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"Uma era de cada vez",
  "common.back":"Voltar",
  "common.rivals":{one:"{n} rival",other:"{n} rivais"},
@@ -553,7 +553,7 @@ export const DICT_PT_PT={
  "medals.earnedMany":"Conquistadas",
  "medals.aria":"Medalhas: {count}",
  // ── Tutorial ──
- "tut.invite.title":"Primeira vez em Impérios?",
+ "tut.invite.title":"Primeira vez em Eracrest?",
  "tut.invite.text":"Aprenda a jogar com uma partida guiada. Pode sair quando quiser.",
  "tut.invite.steps":"5 passos",
  "tut.invite.time":"cerca de 2 min",
