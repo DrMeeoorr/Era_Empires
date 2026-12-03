@@ -40,7 +40,7 @@ inclui espaços e pontuação.
 > • De 1 a 3 rivais e cinco dificuldades, de Muito fácil a Lendário.
 > • Mapa padrão ou sorteado, em quatro tamanhos.
 > • Sete terrenos: só visuais ou com efeitos no jogo.
-> • Partidas de 10 a 15 minutos no mapa original, ou longas, sem limite de eras, em mapas até 4× maiores.
+> • Partidas de cerca de 15 minutos no mapa original, ou longas, sem limite de eras, em mapas até 4× maiores.
 > • Estratégia por turnos: cada era é um turno, e você pensa o quanto quiser.
 > • Jogue sem internet: tudo funciona offline, e a partida fica salva no aparelho. *(só no app Android; ver seção 4)*
 > • Tutorial rápido e 12 medalhas para conquistar.
@@ -103,7 +103,7 @@ Para o `tradutor` conferir:
 | Ponto do texto | Quem confirma | Situação em 03/12/2026 |
 |---|---|---|
 | **Offline / sem internet**: só usar quando o app Android funcionar sem rede de fato (hoje o jogo é uma página web; a fonte já está no próprio jogo) | `arquiteto` | **Confirmado em 03/12/2026, com condições.** O jogo não carrega nada de fora (sem CDN, fontes externas, analytics ou chamadas de rede); salvamento local; testado com a rede bloqueada: 3 eras jogadas e partida retomada após recarregar. Condições: app Capacitor com os arquivos locais (sem `server.url`), `storage.js` → `@capacitor/preferences`, nada que use rede no app (analytics, anúncios, Play Games, compras), e testar em modo avião antes de publicar. |
-| **"Cerca de 12 minutos no mapa original"** (estimativa: Original, 1 rival, Médio, sem limite: 27 eras, ~12 min; `docs/decisoes.md`, 22/11/2026). Com 15 ou 30 eras pode ser menos. | `game-designer` | **Corrigido em 03/12/2026 para "10 a 15 minutos".** Partida padrão (Médio, 1 rival, 30 eras, Original): 26,4 eras em média (240 simulações) × 20–40 s por era ≈ 13 min. 15 eras: 6–9 min; 2–3 rivais: 15–20 min; 4× com 3 rivais sem limite: ~26 min. Estimativa, ninguém foi cronometrado. |
+| **"Cerca de 12 minutos no mapa original"** (estimativa: Original, 1 rival, Médio, sem limite: 27 eras, ~12 min; `docs/decisoes.md`, 22/11/2026). Com 15 ou 30 eras pode ser menos. | `game-designer` | **Definido pelo usuário em 03/12/2026: "cerca de 15 minutos"** (igual ao itch.io; cronometragem do qa-testes em `docs/duracao-partida.md`: jogador médio 9–11 min, novato 16–21 min). Antes: "10 a 15 minutos". Partida padrão (Médio, 1 rival, 30 eras, Original): 26,4 eras em média (240 simulações) × 20–40 s por era ≈ 13 min. 15 eras: 6–9 min; 2–3 rivais: 15–20 min; 4× com 3 rivais sem limite: ~26 min. Estimativa, ninguém foi cronometrado. |
 | **"Por turnos"** como descrição do jogo (cada era o jogador divide o Ouro e dá ordens) | `game-designer` | **Confirmado em 03/12/2026.** Cada era é um turno, com ordens resolvidas ao mesmo tempo (como Diplomacy). Título pt-BR continua "Estratégia por Eras"; "por turnos" entra na descrição longa. en "Turn-Based Strategy", it "a turni", de "Rundenstrategie", fr "au tour par tour" corretos. Não usar "4X". |
 | **"De 1 a 3 rivais"** (é o que a tela Nova partida mostra) | `mobile-ux` | Conferido no dicionário pt-BR (`setup.rivals1/2/3`) em 03/12/2026. |
 | **Cinco dificuldades**, **quatro tamanhos de mapa**, **sete terrenos**, **12 medalhas** | `game-designer` / `mobile-ux` | **Conferido no código em 03/12/2026**: `DIFFICULTIES`, `MAP_SIZES`, `TERRAINS`, `MEDALS`. O motor aceita até 5 rivais, mas só nos laboratórios: não anunciar mais de 3. |

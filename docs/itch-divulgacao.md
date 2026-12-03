@@ -12,7 +12,7 @@ Convenções deste documento:
 - **"conferir"** = fato do itch.io (ou do Reddit) que precisa ser confirmado na documentação ou na página atual antes de
   usar. Não há números inventados sobre o itch.io aqui.
 - **Nome do jogo: Eracrest** (decidido em 03/12/2026, igual em todos os idiomas; ver `docs/decisoes.md`). Endereço
-  da página: `<perfil>.itch.io/eracrest`. Único marcador que falta: `<perfil>` (o perfil da conta do usuário no itch).
+  da página: `meeoorr.itch.io/eracrest` (perfil do usuário no itch: **meeoorr**).
 - Toda ação externa (deixar a página pública, postar devlog, postar no fórum do itch, inscrever em jam, postar no
   Reddit) **só acontece com aprovação explícita do usuário**.
 - **Quem envia:** o **usuário**, pelo site do itch.io, com a conta dele. O agente entrega prontos o zip, os textos e as
@@ -83,7 +83,7 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 
 - **Título da página:** **Eracrest** (igual em todos os idiomas, sem tradução — decisão de 03/12/2026). Se o itch
   permitir um título maior, seguir o padrão da loja: marca + palavras de busca (ex.: "Eracrest: Empire Strategy").
-- **Endereço:** `<perfil>.itch.io/eracrest`.
+- **Endereço:** `meeoorr.itch.io/eracrest`.
 - **Subtítulo curto** (campo "short description / tagline" — conferir o limite de caracteres):
   - en: "Split your gold, attack, win. A pocket-sized 4X in about 15 minutes."
   - pt-BR: "Divida o ouro, ataque, vença. Estratégia de bolso em cerca de 15 minutos."
@@ -384,7 +384,7 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 > It's an open test before the mobile release, so I'd really like to know: is the tutorial clear, and which strategy
 > worked for you?
 >
-> Play: https://<perfil>.itch.io/eracrest
+> Play: https://meeoorr.itch.io/eracrest
 
 ### Texto 2 — r/IndieGaming / r/StrategyGames (com GIF)
 
@@ -457,7 +457,7 @@ O registro fica em **`docs/itch-retorno.md`** (decidido), com o modelo de tabela
 
 ## 6. Checklist rápido do dia D
 
-- [ ] Marcador `<perfil>` trocado pelo perfil real da conta no itch.
+- [ ] Endereço da página conferido: `meeoorr.itch.io/eracrest`.
 - [ ] Zip testado (360 × 640 e computador, sem erro no console nem 404).
 - [ ] Página: título, subtítulo, textos en + pt-BR, frases it/de/fr, capa, 5 capturas, GIF, tags, gênero, idiomas.
 - [ ] Preço: "pague quanto quiser", mínimo 0, sem pedido de doação antes de jogar.
@@ -483,5 +483,4 @@ r/IndieGaming); só jams que aceitam jogo pronto; comentários e avaliações li
 
 ### Ainda pendente
 
-- Nada de decisão. Só falta o perfil da conta no itch (`<perfil>`) e o usuário cronometrar 2–3 partidas no celular
-  para confirmar "cerca de 15 minutos".
+- Nada. Todas as decisões da página estão tomadas (perfil **meeoorr**, nome Eracrest, "cerca de 15 minutos").

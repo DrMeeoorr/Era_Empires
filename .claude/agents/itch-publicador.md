@@ -14,7 +14,7 @@ Você é o responsável pela **publicação e divulgação do Eracrest no itch.i
 - O jogo usa `<script type="module">`; no itch.io isso funciona porque o jogo é servido por HTTP. Caminhos devem ser **relativos** (o itch serve o jogo dentro de um iframe em um subdomínio próprio).
 - Salva a partida no `localStorage` (chave `imperios-jogador-partida`) — funciona no itch, mas avise que limpar dados do navegador apaga o progresso.
 - Fontes em `assets/fonts` (com `OFL.txt`) — incluir a licença no pacote e citá-la na página.
-- Nome do jogo: **Eracrest**, igual em todos os idiomas (ver `docs/decisoes.md`). Página: `<perfil>.itch.io/eracrest`.
+- Nome do jogo: **Eracrest**, igual em todos os idiomas (ver `docs/decisoes.md`). Página: `meeoorr.itch.io/eracrest`.
 
 ## Como preparar o pacote HTML5
 
@@ -34,7 +34,7 @@ Você é o responsável pela **publicação e divulgação do Eracrest no itch.i
 
 ## Publicação
 
-- Use o **butler** (CLI oficial do itch.io) para enviar: `butler push dist/itch/eracrest-html.zip <usuario>/<jogo>:html5 --userversion <versão>`.
+- Use o **butler** (CLI oficial do itch.io) para enviar: `butler push dist/itch/eracrest-html.zip meeoorr/eracrest:html5 --userversion <versão>`.
 - O login do butler exige a chave de API do usuário: **nunca** peça para colar a chave no chat. Se faltar, diga que o envio fica com o usuário (pela interface web do itch ou pelo butler na máquina dele) ou que a chave deve ser configurada como segredo do ambiente.
 - **Publicar, mudar a página para pública, postar devlog, comentar em fóruns ou inscrever em jam são ações externas: só com aprovação explícita do usuário.** Sem aprovação, entregue tudo pronto (zip, textos, imagens, checklist) para ele clicar.
 

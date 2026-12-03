@@ -420,7 +420,7 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
 Plano completo em `docs/itch-divulgacao.md`.
 - **Preço:** "pague quanto quiser", mínimo 0.
 - **Ordem:** itch.io **antes** da Google Play (2–4 semanas antes), funcionando como teste aberto para recolher retorno.
-- **Nome da página e endereço:** **Eracrest**, endereço `<perfil>.itch.io/eracrest` (nome decidido em 03/12/2026,
+- **Nome da página e endereço:** **Eracrest**, endereço `meeoorr.itch.io/eracrest` (perfil do usuário no itch: **meeoorr**) (nome decidido em 03/12/2026,
   seção "Nome do jogo: ERACREST").
 - **Conta e envio:** o usuário cria ou usa a conta e envia o zip pelo site do itch.io. O agente entrega pronto o zip,
   os textos e as imagens. Nada de butler nem de chave de API por enquanto.
@@ -438,3 +438,6 @@ Plano completo em `docs/itch-divulgacao.md`.
   com base na cronometragem por automação do qa-testes (`docs/duracao-partida.md`): no padrão (Médio, 1 rival, 30 eras)
   o jogador médio leva 9–11 min e o novato 16–21 min. Não anunciar "10 minutos". Vale confirmar com 2–3 partidas
   cronometradas no celular.
+- **Atualização (03/12/2026, decidido pelo usuário):** perfil do itch.io **meeoorr** (página `meeoorr.itch.io/eracrest`).
+  Duração anunciada **"cerca de 15 minutos"** em todos os lugares (itch.io e ficha da loja, que antes dizia "10 a 15
+  minutos"). A cronometragem no celular pelo usuário não é mais necessária.
