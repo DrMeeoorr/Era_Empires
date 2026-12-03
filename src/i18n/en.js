@@ -1,8 +1,8 @@
 // Dicionário en — inglês (neutro/americano). Mesmas chaves do pt-BR.js (o que faltar aparece em pt-BR).
 // Glossário em docs/idiomas.md (Gold, Might, Works, Science, era, region, rival, Domination, Supremacy, Classic…).
 export const DICT_EN={
- "app.title":"EMPIRES",
- "app.tabTitle":"Empires",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"One era at a time",
  "common.back":"Back",
  "common.rivals":{one:"{n} rival",other:"{n} rivals"},
@@ -553,7 +553,7 @@ export const DICT_EN={
  "medals.earnedMany":"Earned",
  "medals.aria":"Medals: {count}",
  // ── Tutorial ──
- "tut.invite.title":"First time in Empires?",
+ "tut.invite.title":"First time in Eracrest?",
  "tut.invite.text":"Learn by playing a guided game. You can leave whenever you want.",
  "tut.invite.steps":"5 steps",
  "tut.invite.time":"about 2 min",

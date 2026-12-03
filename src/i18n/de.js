@@ -2,8 +2,8 @@
 // Glossário em docs/idiomas.md (Gold, Stärke, Bauwerke, Forschung, Ära, Region, Rivale, Gebietsherrschaft, Vormacht…).
 // Palavras longas: preferir formas curtas nos botões e etiquetas.
 export const DICT_DE={
- "app.title":"IMPERIEN",
- "app.tabTitle":"Imperien",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"Eine Ära nach der anderen",
  "common.back":"Zurück",
  "common.rivals":{one:"{n} Rivale",other:"{n} Rivalen"},
@@ -554,7 +554,7 @@ export const DICT_DE={
  "medals.earnedMany":"Gewonnen",
  "medals.aria":"Medaillen: {count}",
  // ── Tutorial ──
- "tut.invite.title":"Zum ersten Mal bei Imperien?",
+ "tut.invite.title":"Zum ersten Mal bei Eracrest?",
  "tut.invite.text":"Lerne beim Spielen in einer geführten Partie. Du kannst jederzeit aufhören.",
  "tut.invite.steps":"5 Schritte",
  "tut.invite.time":"etwa 2 Min.",

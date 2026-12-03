@@ -4,8 +4,8 @@
 // Plural: {one:"…", other:"…"} (a forma vem de params.count ou params.n).
 // O texto aqui tem de ser igual ao que o jogo mostra hoje (o pt-BR não muda ao passar para o dicionário).
 export const DICT_PT_BR={
- "app.title":"IMPÉRIOS",
- "app.tabTitle":"Impérios",
+ "app.title":"ERACREST",
+ "app.tabTitle":"Eracrest",
  "home.tagline":"Uma era de cada vez",
  "common.back":"Voltar",
  "common.rivals":{one:"{n} rival",other:"{n} rivais"},
@@ -561,7 +561,7 @@ export const DICT_PT_BR={
  "medals.earnedMany":"Conquistadas",
  "medals.aria":"Medalhas: {count}",
  // ── Tutorial ──
- "tut.invite.title":"Primeira vez em Impérios?",
+ "tut.invite.title":"Primeira vez em Eracrest?",
  "tut.invite.text":"Aprenda jogando uma partida guiada. Você pode sair quando quiser.",
  "tut.invite.steps":"5 passos",
  "tut.invite.time":"cerca de 2 min",

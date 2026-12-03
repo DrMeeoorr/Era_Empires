@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eracrest — comparar propostas de ícone</title>
+<style>
+:root{--ink:#0a1322;--sea:#0d1b31;--card:#122340;--line:#2a3d5c;--gold:#f4bd50;--parch:#efe3c2;--muted:#b4c0d2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--parch);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:1240px;margin:0 auto;padding:24px 20px 40px}
+h1{margin:0 0 4px;font:400 28px "Marcellus SC",Georgia,serif;color:var(--gold);letter-spacing:.04em}
+h2{margin:0;font:400 22px "Marcellus SC",Georgia,serif;color:var(--gold)}
+h3{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+p{margin:0 0 6px;color:var(--muted)}
+@font-face{font-family:"Marcellus SC";src:url(../../fonts/marcellus-sc-latin-400.woff2) format("woff2")}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:18px}
+.top{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.top p{margin:0}
+.grid{display:grid;grid-template-columns:512px 1fr;gap:16px}
+.big{width:512px;height:512px;display:block}
+.col{display:grid;gap:12px;align-content:start}
+.pane{border-radius:10px;padding:12px;display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.light{background:#f3f1ea;color:#333}.dark{background:#111;color:#ccc}
+.pane figure{margin:0;display:grid;justify-items:center;gap:4px;font-size:11px}
+.pane .lab{width:100%;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.m-circle{border-radius:50%}
+.m-round{border-radius:22%}
+.m-store{border-radius:20%}
+.m-squircle{clip-path:url(#squircle)}
+canvas.px{width:96px;height:96px;image-rendering:pixelated}
+.layers{display:flex;gap:12px}
+.layer{position:relative;width:162px;height:162px;background:repeating-conic-gradient(#ccc 0 25%,#eee 0 50%) 0 0/16px 16px;border-radius:6px;overflow:hidden}
+.layer img,.layer svg{position:absolute;inset:0;width:100%;height:100%}
+.layer + figcaption{font-size:11px;color:var(--muted);text-align:center;margin-top:4px}
+.phones{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.phone{border-radius:22px;padding:22px 14px 18px;border:6px solid #000}
+.phone.wl{background:linear-gradient(160deg,#cfe3f5,#f6e3c8)}
+.phone.wd{background:linear-gradient(160deg,#1b2333,#3a2a3f)}
+.home{display:grid;grid-template-columns:repeat(5,1fr);row-gap:16px}
+.app{display:grid;justify-items:center;gap:5px;font-size:11.5px}
+.wl .app{color:#1b1b1b}.wd .app{color:#f2f2f2;text-shadow:0 1px 2px #000}
+.app img,.app .gen{width:56px;height:56px;display:block}
+.store{display:flex;gap:16px;background:#fff;border-radius:12px;padding:14px;color:#222}
+.store .app{color:#222;width:84px;text-align:center}
+.store .app img,.store .app .gen{width:72px;height:72px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:18px;border-top:2px dashed #e33;vertical-align:middle;margin-right:4px}
+.legend i.c{border-color:#06c}.legend i.s{border-top-style:solid;border-color:#0a0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="squircle" clipPathUnits="objectBoundingBox"><path d="M1.0000 0.5000L0.9996 0.6680L0.9983 0.7214L0.9961 0.7601L0.9931 0.7912L0.9892 0.8175L0.9844 0.8405L0.9787 0.8608L0.9720 0.8789L0.9644 0.8952L0.9558 0.9100L0.9461 0.9233L0.9353 0.9353L0.9233 0.9461L0.9100 0.9558L0.8952 0.9644L0.8789 0.9720L0.8608 0.9787L0.8405 0.9844L0.8175 0.9892L0.7912 0.9931L0.7601 0.9961L0.7214 0.9983L0.6680 0.9996L0.5000 1.0000L0.3320 0.9996L0.2786 0.9983L0.2399 0.9961L0.2088 0.9931L0.1825 0.9892L0.1595 0.9844L0.1392 0.9787L0.1211 0.9720L0.1048 0.9644L0.0900 0.9558L0.0767 0.9461L0.0647 0.9353L0.0539 0.9233L0.0442 0.9100L0.0356 0.8952L0.0280 0.8789L0.0213 0.8608L0.0156 0.8405L0.0108 0.8175L0.0069 0.7912L0.0039 0.7601L0.0017 0.7214L0.0004 0.6680L0.0000 0.5000L0.0004 0.3320L0.0017 0.2786L0.0039 0.2399L0.0069 0.2088L0.0108 0.1825L0.0156 0.1595L0.0213 0.1392L0.0280 0.1211L0.0356 0.1048L0.0442 0.0900L0.0539 0.0767L0.0647 0.0647L0.0767 0.0539L0.0900 0.0442L0.1048 0.0356L0.1211 0.0280L0.1392 0.0213L0.1595 0.0156L0.1825 0.0108L0.2088 0.0069L0.2399 0.0039L0.2786 0.0017L0.3320 0.0004L0.5000 0.0000L0.6680 0.0004L0.7214 0.0017L0.7601 0.0039L0.7912 0.0069L0.8175 0.0108L0.8405 0.0156L0.8608 0.0213L0.8789 0.0280L0.8952 0.0356L0.9100 0.0442L0.9233 0.0539L0.9353 0.0647L0.9461 0.0767L0.9558 0.0900L0.9644 0.1048L0.9720 0.1211L0.9787 0.1392L0.9844 0.1595L0.9892 0.1825L0.9931 0.2088L0.9961 0.2399L0.9983 0.2786L0.9996 0.3320L1.0000 0.5000Z"/></clipPath>
+</defs></svg>
+<main>
+<h1>Eracrest — propostas de ícone</h1>
+<p>Arte de 512×512 para a Play Store = área visível (72 dp) do ícone adaptativo de 108 dp. O "E" é a letra da Marcellus SC convertida em caminho (não depende da fonte). Cores tiradas do jogo (céu "Aurora", colinas, ouro #f4bd50, pergaminho #efe3c2, azul-marinho #0d1b31).</p>
+<div id="icons"></div>
+
+<section class="card">
+  <div class="top"><h2>Tela inicial simulada</h2><p>56 px, ao lado de ícones genéricos e de ícones típicos de estratégia (rosto de guerreiro, simulados).</p></div>
+  <div class="phones">
+    <div class="phone wl"><h3 style="color:#333">Papel de parede claro · máscara círculo</h3><div class="home" data-mask="m-circle"></div></div>
+    <div class="phone wd"><h3>Papel de parede escuro · máscara squircle</h3><div class="home" data-mask="m-squircle"></div></div>
+  </div>
+</section>
+
+<section class="card">
+  <div class="top"><h2>Resultado de busca na loja</h2><p>72 px com cantos de 20% (como a Play Store aplica), entre ícones de estratégia simulados.</p></div>
+  <div class="store" id="store"></div>
+</section>
+</main>
+<script>
+const ICONS=[
+  {id:'a-brasao',l:'A',name:'Brasão',desc:'Escudo de ouro com o "E" dourado no campo azul-marinho, sobre fundo violeta da "Aurora".'},
+  {id:'b-colina',l:'B',name:'Colina com estandarte',desc:'O topo da colina (crest) ao nascer do sol, com um estandarte vermelho e o "E" — eco da tela inicial.'},
+  {id:'c-letra',l:'C',name:'Letra com moldura',desc:'Só o "E" azul-marinho dentro de um anel duplo, sobre ouro chapado. O mais simples.'}
+];
+const masks=[['m-circle','círculo'],['m-round','quadrado arredondado'],['m-squircle','squircle'],['m-store','Play Store (20%)']];
+function img(src,size,cls=''){return '<img src="'+src+'" width="'+size+'" height="'+size+'" class="'+cls+'" alt="">'}
+function sizes(id){return [512,192,96,48].slice(1).map(s=>'<figure>'+img(id+'.svg',s,'m-squircle')+'<figcaption>'+s+' px</figcaption></figure>').join('')
+  +'<figure><canvas class="px" width="48" height="48" data-src="'+id+'.svg"></canvas><figcaption>48 px reais (ampliado)</figcaption></figure>'}
+function maskRow(id,size){return masks.map(([c,n])=>'<figure>'+img(id+'.svg',size,c)+'<figcaption>'+n+'</figcaption></figure>').join('')}
+const guide='<svg viewBox="0 0 108 108"><rect x=".3" y=".3" width="107.4" height="107.4" fill="none" stroke="#0a0" stroke-width=".6"/><rect x="18" y="18" width="72" height="72" fill="none" stroke="#06c" stroke-width=".6" stroke-dasharray="2 1.5"/><circle cx="54" cy="54" r="33" fill="none" stroke="#e33" stroke-width=".6" stroke-dasharray="2 1.5"/></svg>';
+document.getElementById('icons').innerHTML=ICONS.map(i=>`
+<section class="card">
+  <div class="top"><h2>${i.l} · ${i.name}</h2><p>${i.desc}</p></div>
+  <div class="grid">
+    <figure style="margin:0">${img(i.id+'.svg',512,'big')}<p style="margin-top:6px">512 × 512 (Play Store; arte quadrada, a loja arredonda os cantos)</p></figure>
+    <div class="col">
+      <div class="pane light"><span class="lab">Fundo claro · 192 / 96 / 48</span>${sizes(i.id)}</div>
+      <div class="pane dark"><span class="lab">Fundo escuro · 192 / 96 / 48</span>${sizes(i.id)}</div>
+      <div class="pane light"><span class="lab">Máscaras do Android · 96 px</span>${maskRow(i.id,96)}</div>
+      <div class="pane dark"><span class="lab">Máscaras do Android · 48 px</span>${maskRow(i.id,48)}</div>
+      <div>
+        <h3>Ícone adaptativo — camadas de 108 dp</h3>
+        <div class="layers">
+          <figure style="margin:0"><div class="layer">${img(i.id+'-fundo.svg',162)}${guide}</div><figcaption>fundo</figcaption></figure>
+          <figure style="margin:0"><div class="layer">${img(i.id+'-frente.svg',162)}${guide}</div><figcaption>frente</figcaption></figure>
+          <figure style="margin:0"><div class="layer">${img(i.id+'-fundo.svg',162)}${img(i.id+'-frente.svg',162)}${guide}</div><figcaption>juntas</figcaption></figure>
+        </div>
+        <div class="legend"><span><i class="s"></i>108 dp (camada)</span><span><i class="c"></i>72 dp (visível)</span><span><i></i>66 dp (zona segura)</span></div>
+      </div>
+    </div>
+  </div>
+</section>`).join('');
+
+// Ícones genéricos (sem marca) e ícones "de estratégia" com rosto de guerreiro, desenhados de forma simples.
+function gen(bg,shape){return '<svg class="gen" viewBox="0 0 72 72"><rect width="72" height="72" fill="'+bg+'"/>'+shape+'</svg>'}
+const G={
+  Relógio:gen('#3b6fd8','<circle cx="36" cy="36" r="18" fill="none" stroke="#fff" stroke-width="5"/><path d="M36 26v11l7 5" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>'),
+  Fotos:gen('#fff','<circle cx="28" cy="28" r="10" fill="#ea4335"/><circle cx="44" cy="28" r="10" fill="#fbbc04"/><circle cx="28" cy="44" r="10" fill="#4285f4"/><circle cx="44" cy="44" r="10" fill="#34a853"/>'),
+  Mensagens:gen('#1a73e8','<path d="M18 22h36v22H32l-9 8v-8h-5z" fill="#fff"/>'),
+  Câmera:gen('#5f6368','<rect x="16" y="24" width="40" height="28" rx="6" fill="#fff"/><circle cx="36" cy="38" r="8" fill="#5f6368"/>'),
+  Mapas:gen('#e8f0fe','<path d="M36 16c-9 0-15 7-15 15 0 11 15 25 15 25s15-14 15-25c0-8-6-15-15-15z" fill="#ea4335"/><circle cx="36" cy="31" r="5" fill="#fff"/>'),
+  Agenda:gen('#fff','<rect x="16" y="18" width="40" height="38" rx="4" fill="#4285f4"/><rect x="20" y="28" width="32" height="24" fill="#fff"/><text x="36" y="48" font-size="18" text-anchor="middle" fill="#4285f4" font-family="sans-serif" font-weight="700">3</text>'),
+  Música:gen('#ff5722','<path d="M30 20v24a7 7 0 1 0 4 6V28h14v-8z" fill="#fff"/>'),
+  Notas:gen('#fbbc04','<rect x="20" y="18" width="32" height="38" rx="3" fill="#fff"/><path d="M26 28h20M26 36h20M26 44h12" stroke="#fbbc04" stroke-width="3"/>'),
+};
+function warrior(bg1,bg2,helm,face){return gen(bg1,'<rect y="40" width="72" height="32" fill="'+bg2+'"/><path d="M18 72c2-14 8-20 18-20s16 6 18 20z" fill="'+helm+'"/><ellipse cx="36" cy="38" rx="12" ry="14" fill="'+face+'"/><path d="M22 36c0-14 6-22 14-22s14 8 14 22h-6c0-8-3-12-8-12s-8 4-8 12z" fill="'+helm+'"/><path d="M36 8l3 8h-6z" fill="#e33"/><path d="M30 37h4M38 37h4" stroke="#222" stroke-width="2"/>')}
+const W={
+  'Reinos Guerra':warrior('#6b1d1d','#3a0f0f','#b8b8b8','#d9a07a'),
+  'Clã Fúria':warrior('#2b3a1a','#16200c','#8a6a3a','#c98d63'),
+  'Império Ferro':warrior('#1f2d4a','#121b2e','#d4a640','#e0b090'),
+  'Lâmina':warrior('#4a2a12','#2a1508','#9aa3ad','#b97f5b'),
+};
+const ours=ICONS.map(i=>['Eracrest '+i.l,i.id]);
+function app(label,html){return '<div class="app">'+html+'<span>'+label+'</span></div>'}
+document.querySelectorAll('.home').forEach(h=>{const m=h.dataset.mask;const gk=Object.keys(G),wk=Object.keys(W);
+  const cells=[];
+  cells.push(app(gk[0],G[gk[0]]),app(wk[0],W[wk[0]]),app(ours[0][0],img(ours[0][1]+'.svg',56,m)),app(gk[1],G[gk[1]]),app(wk[1],W[wk[1]]));
+  cells.push(app(gk[2],G[gk[2]]),app(ours[1][0],img(ours[1][1]+'.svg',56,m)),app(wk[2],W[wk[2]]),app(gk[3],G[gk[3]]),app(gk[4],G[gk[4]]));
+  cells.push(app(wk[3],W[wk[3]]),app(gk[5],G[gk[5]]),app(gk[6],G[gk[6]]),app(ours[2][0],img(ours[2][1]+'.svg',56,m)),app(gk[7],G[gk[7]]));
+  h.innerHTML=cells.join('');
+  h.querySelectorAll('.gen').forEach(s=>s.classList.add(m));
+});
+const st=[];const wk=Object.keys(W);
+st.push(app(wk[0],W[wk[0]]),app(ours[0][0],img(ours[0][1]+'.svg',72,'m-store')),app(wk[1],W[wk[1]]),app(ours[1][0],img(ours[1][1]+'.svg',72,'m-store')),app(wk[2],W[wk[2]]),app(ours[2][0],img(ours[2][1]+'.svg',72,'m-store')),app(wk[3],W[wk[3]]));
+document.getElementById('store').innerHTML=st.join('');
+document.querySelectorAll('#store .gen').forEach(s=>s.classList.add('m-store'));
+
+// 48 px reais: desenha a 48×48 num canvas e mostra ampliado sem suavizar.
+document.querySelectorAll('canvas.px').forEach(c=>{const im=new Image();im.onload=()=>{const x=c.getContext('2d');x.save();x.beginPath();x.arc(24,24,24,0,Math.PI*2);x.clip();x.drawImage(im,0,0,48,48);x.restore();c.dataset.ok=1};im.src=c.dataset.src});
+</script>
+</body>
+</html>

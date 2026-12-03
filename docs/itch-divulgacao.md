@@ -11,9 +11,8 @@ Convenções deste documento:
   **D+14 e D+28**. Nesse intervalo o itch.io funciona como **teste aberto**.
 - **"conferir"** = fato do itch.io (ou do Reddit) que precisa ser confirmado na documentação ou na página atual antes de
   usar. Não há números inventados sobre o itch.io aqui.
-- **Marcadores que ainda faltam preencher** (não publicar com eles):
-  - **[NOME DO JOGO]** — nome do jogo e título da página: **PENDENTE** (o nome ainda está sendo decidido).
-  - **[endereço]** — endereço da página no itch (`<perfil>.itch.io/[endereço]`): **PENDENTE**, depende do nome.
+- **Nome do jogo: Eracrest** (decidido em 03/12/2026, igual em todos os idiomas; ver `docs/decisoes.md`). Endereço
+  da página: `<perfil>.itch.io/eracrest`. Único marcador que falta: `<perfil>` (o perfil da conta do usuário no itch).
 - Toda ação externa (deixar a página pública, postar devlog, postar no fórum do itch, inscrever em jam, postar no
   Reddit) **só acontece com aprovação explícita do usuário**.
 - **Quem envia:** o **usuário**, pelo site do itch.io, com a conta dele. O agente entrega prontos o zip, os textos e as
@@ -80,12 +79,11 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 
 ## 2. Preparação da página
 
-### Nome e endereço — PENDENTE
+### Nome e endereço
 
-- **Título da página:** **[NOME DO JOGO]** — pendente; o nome do jogo ainda está sendo decidido (retomar antes do
-  lançamento). Quando decidido, trocar o marcador em todos os textos deste documento.
-- **Endereço:** `<perfil>.itch.io/[endereço]` — pendente; depende do nome. Conferir se o itch aceita/normaliza acentos
-  no endereço (preferir sem acento).
+- **Título da página:** **Eracrest** (igual em todos os idiomas, sem tradução — decisão de 03/12/2026). Se o itch
+  permitir um título maior, seguir o padrão da loja: marca + palavras de busca (ex.: "Eracrest: Empire Strategy").
+- **Endereço:** `<perfil>.itch.io/eracrest`.
 - **Subtítulo curto** (campo "short description / tagline" — conferir o limite de caracteres):
   - en: "Split your gold, attack, win. A pocket-sized 4X in about 15 minutes."
   - pt-BR: "Divida o ouro, ataque, vença. Estratégia de bolso em cerca de 15 minutos."
@@ -94,7 +92,7 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 
 > **A whole war of empires in your pocket, in about 15 minutes.**
 >
-> [NOME DO JOGO] is a turn-based strategy game made for your phone. Each era you do three things:
+> Eracrest is a turn-based strategy game made for your phone. Each era you do three things:
 >
 > 1. **Split your gold** between Military, Works and Science.
 > 2. **Give attack orders** on neighbouring regions.
@@ -128,7 +126,7 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 
 > **Uma guerra de impérios inteira na palma da mão, em cerca de 15 minutos.**
 >
-> [NOME DO JOGO] é um jogo de estratégia por turnos feito para o celular. A cada era você faz três coisas:
+> Eracrest é um jogo de estratégia por turnos feito para o celular. A cada era você faz três coisas:
 >
 > 1. **Divide o ouro** entre Militar, Obras e Ciência.
 > 2. **Dá ordens de ataque** às regiões vizinhas.
@@ -168,12 +166,11 @@ essas frases.
 
 | Idioma | Frase | Status |
 |---|---|---|
-| Italiano | [NOME DO JOGO] è un gioco di strategia a turni per smartphone, tutto in italiano: un'intera guerra di imperi in circa 15 minuti. Gioca subito: dividi l'oro, attacca e vinci, un'era alla volta. | pronto (tradutor, 03/12/2026) |
-| Alemão | [NOME DO JOGO] ist ein rundenbasiertes Strategiespiel fürs Handy, komplett auf Deutsch: ein ganzer Krieg der Imperien in etwa 15 Minuten. Spiel jetzt: Verteile dein Gold, greif an und gewinne – eine Ära nach der anderen. | pronto (tradutor, 03/12/2026) |
-| Francês | [NOME DO JOGO] est un jeu de stratégie au tour par tour pour mobile, entièrement en français : toute une guerre d'empires en 15 minutes environ. Jouez dès maintenant : répartissez l'or, attaquez et gagnez, une ère à la fois. | pronto (tradutor, 03/12/2026) |
+| Italiano | Eracrest è un gioco di strategia a turni per smartphone, tutto in italiano: un'intera guerra di imperi in circa 15 minuti. Gioca subito: dividi l'oro, attacca e vinci, un'era alla volta. | pronto (tradutor, 03/12/2026) |
+| Alemão | Eracrest ist ein rundenbasiertes Strategiespiel fürs Handy, komplett auf Deutsch: ein ganzer Krieg der Imperien in etwa 15 Minuten. Spiel jetzt: Verteile dein Gold, greif an und gewinne – eine Ära nach der anderen. | pronto (tradutor, 03/12/2026) |
+| Francês | Eracrest est un jeu de stratégie au tour par tour pour mobile, entièrement en français : toute une guerre d'empires en 15 minutes environ. Jouez dès maintenant : répartissez l'or, attaquez et gagnez, une ère à la fois. | pronto (tradutor, 03/12/2026) |
 
-Frases escritas pelo tradutor em 03/12/2026. Quando o nome for decidido, basta trocar [NOME DO JOGO] pelo nome
-naquele idioma (hoje IMPERI no italiano, IMPERIEN no alemão, EMPIRES no francês, conforme `docs/idiomas.md`).
+Frases escritas pelo tradutor em 03/12/2026. O nome Eracrest é o mesmo em todos os idiomas.
 
 ### Classificação e campos da página
 
@@ -231,7 +228,7 @@ Todas em retrato (exceto a capa), a partir da versão do jogador, sem nada de la
 
 | # | Arquivo | Tamanho | O que mostra |
 |---|---|---|---|
-| 1 | Capa | 630 × 500 (mínimo 315 × 250 — conferir) | Cena "Aurora" (céu, sol, colinas com as bandeiras) + **[NOME DO JOGO]** na fonte Marcellus SC + lema curto. Legível em miniatura: pouco texto, contraste forte. Só pode ser feita depois que o nome for decidido. |
+| 1 | Capa | 630 × 500 (mínimo 315 × 250 — conferir) | Cena "Aurora" (céu, sol, colinas com as bandeiras) + **Eracrest** na fonte Marcellus SC + lema curto. Legível em miniatura: pouco texto, contraste forte. Só pode ser feita depois que o nome for decidido. |
 | 2 | Captura 1 — Mapa | 1080 × 1920 (ou 720 × 1280) | Meio de partida no mapa Original, com várias cores de impérios, terrenos visíveis, regiões marcadas com ⚔. Legenda: "Attack neighbouring regions". |
 | 3 | Captura 2 — Dividir o ouro | idem | Folha "Dividir o ouro" com Militar / Obras / Ciência e os planos rápidos. Legenda: "Split your gold each era". |
 | 4 | Captura 3 — Vitória | idem | Tela de resultado com vitória (ex.: "Vitória por domínio do mapa!") e faixa de medalha. |
@@ -269,9 +266,9 @@ O itch.io entra **2 a 4 semanas antes da Google Play (G)**, como **teste aberto*
 
 | Quando | Tarefa | Quem |
 |---|---|---|
-| D-14 | Decidir o **nome do jogo e o endereço** (único item pendente). | usuário |
+| D-14 | Conferir que o endereço `eracrest` está livre no itch e reservar a página (rascunho, não pública). | usuário |
 | D-14 | Cronometrar 3–5 partidas no celular (Original, 1 rival, 15 e 30 eras) e trocar o marcador de duração nos textos. | qa-testes / mobile-ux → itch-publicador |
-| D-12 | Trocar [NOME DO JOGO] nas frases em it/de/fr (já escritas) e pedir ao tradutor uma revisão final. | itch-publicador → tradutor |
+| D-12 | Pedir ao tradutor uma revisão final das frases em it/de/fr. | itch-publicador → tradutor |
 | D-12 | Criar ou usar a conta do itch; montar o perfil do criador (foto, bio curta, sem link do GitHub). | usuário |
 | D-12 | Gerar o pacote, rodar os testes, testar o zip localmente. | itch-publicador + qa-testes |
 | D-10 | Produzir capa, 5 capturas e GIF. | itch-publicador + mobile-ux |
@@ -318,7 +315,7 @@ O itch.io entra **2 a 4 semanas antes da Google Play (G)**, como **teste aberto*
 
 | # | Quando | Tema | Ideia do conteúdo |
 |---|---|---|---|
-| 1 | D | "[NOME DO JOGO] is out — open test before the mobile release" | O que é o jogo, 3 passos de cada era, GIF, aviso de que é teste aberto, convite para comentar e avaliar. |
+| 1 | D | "Eracrest is out — open test before the mobile release" | O que é o jogo, 3 passos de cada era, GIF, aviso de que é teste aberto, convite para comentar e avaliar. |
 | 2 | D+7 | "Three investments, three time horizons" | Como Militar, Obras e Ciência rendem em prazos diferentes; dica para quem perdeu no Médio. |
 | 3 | D+14 | Atualização 1 + "What you told us" | O que mudou por causa dos comentários (agradecer quem sugeriu). |
 | 4 | G | "Now on Google Play too" | Lançamento na loja; o itch continua sendo o lugar para jogar no navegador. |
@@ -373,10 +370,10 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 
 ### Texto 1 — r/WebGames / fórum do itch (lançamento)
 
-**Título:** [NOME DO JOGO] — a pocket 4X you can finish in about 15 minutes
+**Título:** Eracrest — a pocket 4X you can finish in about 15 minutes
 [HTML5, mobile]
 
-> Hi! I made [NOME DO JOGO], a small turn-based strategy game for the phone (it works on desktop too).
+> Hi! I made Eracrest, a small turn-based strategy game for the phone (it works on desktop too).
 >
 > Each era you split your gold between Military, Works and Science, give attack orders, and end the era — all
 > orders resolve at the same time. Might is ready next era, Works grow and run out, Science is slow but pays forever.
@@ -387,7 +384,7 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 > It's an open test before the mobile release, so I'd really like to know: is the tutorial clear, and which strategy
 > worked for you?
 >
-> Play: https://<perfil>.itch.io/[endereço]
+> Play: https://<perfil>.itch.io/eracrest
 
 ### Texto 2 — r/IndieGaming / r/StrategyGames (com GIF)
 
@@ -395,7 +392,7 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 
 > [GIF de uma era]
 >
-> [NOME DO JOGO] is a short 4X-style game for phones. The core decision each era: Military gives you Might next era
+> Eracrest is a short 4X-style game for phones. The core decision each era: Military gives you Might next era
 > (and unused Might defends, but decays 20% per era), Works pay gold for a few eras and then run out, Science takes
 > two eras to start but pays forever and makes attacks cheaper. Rivals have different styles (Builder, Scientific,
 > Aggressive…) and react to you.
@@ -460,7 +457,7 @@ O registro fica em **`docs/itch-retorno.md`** (decidido), com o modelo de tabela
 
 ## 6. Checklist rápido do dia D
 
-- [ ] Marcadores trocados: [NOME DO JOGO] (inclusive nas frases it/de/fr) e [endereço].
+- [ ] Marcador `<perfil>` trocado pelo perfil real da conta no itch.
 - [ ] Zip testado (360 × 640 e computador, sem erro no console nem 404).
 - [ ] Página: título, subtítulo, textos en + pt-BR, frases it/de/fr, capa, 5 capturas, GIF, tags, gênero, idiomas.
 - [ ] Preço: "pague quanto quiser", mínimo 0, sem pedido de doação antes de jogar.
@@ -486,4 +483,5 @@ r/IndieGaming); só jams que aceitam jogo pronto; comentários e avaliações li
 
 ### Ainda pendente
 
-- **Nome do jogo / título da página e endereço** (`[NOME DO JOGO]` e `[endereço]`) — retomar antes do lançamento.
+- Nada de decisão. Só falta o perfil da conta no itch (`<perfil>`) e o usuário cronometrar 2–3 partidas no celular
+  para confirmar "cerca de 15 minutos".

@@ -172,7 +172,7 @@ for (const [name, opts] of MOBILE_SCREENS) {
     const { context, page, errors } = await openGame(browser, { contextOptions: { ...opts, reducedMotion: "reduce" }, offerTutorial: true });
     const back = page.locator("#modalRoot .modal-back.modal-invite");
     await back.waitFor({ state: "visible" });
-    assert.match(await back.innerText(), /Primeira vez em Impérios\?[\s\S]*5 passos[\s\S]*cerca de 2 min/);
+    assert.match(await back.innerText(), /Primeira vez em Eracrest\?[\s\S]*5 passos[\s\S]*cerca de 2 min/);
     await assertTargets(page, [['#modalRoot button:has-text("Jogar o tutorial")', "Jogar o tutorial"], ['#modalRoot button:has-text("Agora não")', "Agora não"]], "convite");
     const box = await page.locator("#modalRoot .modal").boundingBox();
     assert.ok(Math.abs(box.y + box.height - page.viewportSize().height) <= 1, "o convite devia ficar colado embaixo");
@@ -185,14 +185,14 @@ for (const [name, opts] of MOBILE_SCREENS) {
   });
 }
 
-test("fonte própria: Marcellus SC vem do próprio jogo (sem internet), no nome IMPÉRIOS e nos títulos; textos comuns na fonte do sistema", async () => {
+test("fonte própria: Marcellus SC vem do próprio jogo (sem internet), no nome ERACREST e nos títulos; textos comuns na fonte do sistema", async () => {
   const { context, page, errors } = await openGame(browser, { contextOptions: MOBILE_SCREENS[0][1] });
   const external = [];
   page.on("request", (r) => { if (!r.url().startsWith("http://imperios.test/") && !r.url().startsWith("data:")) external.push(r.url()); });
   const r = await page.evaluate(async () => {
-    const faces = await document.fonts.load('40px "Marcellus SC"', "IMPÉRIOS");
+    const faces = await document.fonts.load('40px "Marcellus SC"', "ERACREST");
     const ff = (sel) => getComputedStyle(document.querySelector(sel)).fontFamily;
-    return { loaded: faces.length, ok: document.fonts.check('40px "Marcellus SC"', "IMPÉRIOS"), brand: ff(".brand-word"), setup: ff("#setupTitle"), btn: ff("#homeStart") };
+    return { loaded: faces.length, ok: document.fonts.check('40px "Marcellus SC"', "ERACREST"), brand: ff(".brand-word"), setup: ff("#setupTitle"), btn: ff("#homeStart") };
   });
   assert.ok(r.loaded >= 1 && r.ok, "a fonte Marcellus SC não carregou");
   assert.match(r.brand, /^"Marcellus SC"/);
@@ -205,7 +205,7 @@ test("fonte própria: Marcellus SC vem do próprio jogo (sem internet), no nome 
   await context.close();
 });
 
-test("dev.html: os atalhos dos laboratórios continuam na tela inicial; no jogador o título da aba é só 'Impérios'", async () => {
+test("dev.html: os atalhos dos laboratórios continuam na tela inicial; no jogador o título da aba é só 'Eracrest'", async () => {
   const dev = await openGame(browser, { contextOptions: { viewport: { width: 360, height: 640 } }, dev: true });
   for (const sel of ["#homeCompare", "#homeLab"]) await assertClickable(dev.page, sel);
   await dev.page.locator("#homeLab").click();
@@ -213,7 +213,7 @@ test("dev.html: os atalhos dos laboratórios continuam na tela inicial; no jogad
   assert.deepEqual(dev.errors, []);
   await dev.context.close();
   const { context, page, errors } = await openGame(browser, { contextOptions: { viewport: { width: 360, height: 640 } } });
-  assert.equal(await page.title(), "Impérios");
+  assert.equal(await page.title(), "Eracrest");
   const text = await page.evaluate(() => document.body.innerText);
   assert.doesNotMatch(text, /MVP|Funciona offline|sem instalação/);
   assert.deepEqual(errors, []);

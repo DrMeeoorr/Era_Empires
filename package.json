@@ -1,8 +1,8 @@
 {
-  "name": "imperios",
+  "name": "eracrest",
   "version": "1.0.0",
   "private": true,
-  "description": "Impérios — jogo de estratégia por eras (HTML/JS puro). Suíte de testes automáticos.",
+  "description": "Eracrest — jogo de estratégia por eras (HTML/JS puro). Suíte de testes automáticos.",
   "scripts": {
     "start": "node tools/serve.js",
     "build:jogador": "node tools/build-player-html.js",

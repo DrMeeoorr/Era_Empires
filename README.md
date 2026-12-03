@@ -1,5 +1,19 @@
-# Era_Empires
-Game development prototype of civilization inspired game
+# Eracrest
+
+Jogo de estratégia por eras, inspirado em jogos de civilização, feito em HTML, CSS e JavaScript puro (sem
+dependências). **Eracrest** é o nome do jogo em todos os idiomas (decisão de 03/12/2026 em `docs/decisoes.md`).
+
+> **Nomes antigos.** O jogo se chamava "Impérios" e o repositório continua `Era_Empires`. O nome interno
+> `imperios` foi mantido de propósito nas chaves de salvamento (`imperios-…`), no nome de variáveis de depuração
+> (`__imperios`, `__IMPERIOS_TEST__`) e em comentários: mudar as chaves apagaria as partidas e medalhas já
+> guardadas. Não é para trocar.
+
+## App Android (futuro)
+
+Quando o app for criado com o Capacitor, o id do pacote recomendado é **`com.<estúdio>.eracrest`** (minúsculas, sem
+acento). O id **não pode ser trocado** depois que o app é publicado no Play Console, então o `<estúdio>` precisa ser
+**decidido com o usuário antes** de criar o app lá. O nome visível do app é "Eracrest"; o título na loja usa a marca
+mais palavras de busca no idioma (ex.: "Eracrest: Estratégia por Eras").
 
 ## Versão do jogador e versão de desenvolvimento
 
@@ -248,7 +262,7 @@ leem só o estado da partida (`src/app/medals.js`, sem tela); a arte, os avisos 
 index.html            versão do jogador (gerada a partir do dev.html)
 dev.html              versão de desenvolvimento (jogo + laboratórios)
 styles/               base.css (comum), game.css (jogo), screens.css (início, Nova partida, Como jogar), labs.css (só laboratórios)
-assets/fonts/         Marcellus SC (nome IMPÉRIOS e títulos) e a licença OFL.txt
+assets/fonts/         Marcellus SC (nome ERACREST e títulos) e a licença OFL.txt
 src/
   core/               regras do jogo: configuração, mapa, terrenos, economia, militar, eras, fim de partida (sem tela)
   ai/                 decisões e perfis das IAs (sem tela)

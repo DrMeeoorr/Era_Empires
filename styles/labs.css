@@ -1,4 +1,4 @@
-/* Impérios — laboratórios (só versão de desenvolvimento): abas, parâmetros, testes funcionais, barras de progresso. */
+/* Eracrest — laboratórios (só versão de desenvolvimento): abas, parâmetros, testes funcionais, barras de progresso. */
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
 .tab{background:transparent}
 .tab.active{background:#e7b64f;color:#1b2430;border-color:#e7b64f;font-weight:700}

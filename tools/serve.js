@@ -21,6 +21,6 @@ http.createServer((req, res) => {
     res.end(data);
   });
 }).listen(PORT, () => {
-  console.log(`Impérios em http://localhost:${PORT}/  (versão de desenvolvimento: http://localhost:${PORT}/dev.html)`);
+  console.log(`Eracrest em http://localhost:${PORT}/  (versão de desenvolvimento: http://localhost:${PORT}/dev.html)`);
   console.log("Para parar: Ctrl+C");
 });

@@ -1,4 +1,4 @@
-# Quanto tempo dura uma partida do Impérios no celular
+# Quanto tempo dura uma partida do Eracrest no celular
 
 Estimativa feita por automação em 03/12/2026 (qa-testes), para a frase de venda do itch.io.
 **É uma estimativa.** O número final deve ser confirmado pelo usuário jogando 2–3 partidas cronometradas no

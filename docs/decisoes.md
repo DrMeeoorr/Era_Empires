@@ -395,11 +395,33 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
   Desligada, grava `supremacyEnabled=false` (igual ao antigo Conquista) e `victories.supremacy=false`. Configurações e
   saves antigos em Conquista abrem com a chave desligada. As referências a Clássica/Conquista acima são históricas.
 
+## 03/12/2026 — Nome do jogo: ERACREST (marca-loja) — decidido
+- O jogo passa a se chamar **Eracrest** (escrito **ERACREST** no título da tela inicial, com a fonte Marcellus SC).
+  "Era" + *crest* (brasão; topo da colina): "o brasão da era". Estudo em `docs/proposta-nome-jogo.md` (seções 8 e 9).
+- **Igual em todos os idiomas, sem tradução**: substitui a decisão de 23/11/2026 (IMPÉRIOS / EMPIRES / IMPERI / IMPERIEN,
+  ícone "Impérios"). Ícone do app, título da aba, tela inicial, textos do jogo e título da loja usam "Eracrest".
+- Título na loja: marca + palavras de busca no idioma (ex.: "Eracrest: Estratégia por Eras", "Eracrest: Empire Strategy").
+- **Não mudam** (compatibilidade): chaves internas de salvamento/`localStorage`, valores salvos e tudo que entra na
+  impressão digital das simulações. O nome interno "imperios" pode continuar nesses lugares.
+- Domínios livres em 03/12/2026: eracrest.com, .net, .app, .dev, .com.br, .fr (confirmados) e outras extensões.
+  **Pendências do usuário**: registrar eracrest.com, .com.br, .app e .game; conferir à mão Play Store, App Store e bases
+  de marcas (INPI, EUIPO, USPTO) e fazer consulta jurídica antes do registro da marca. O nome do pacote Android
+  (ex.: `com.<estúdio>.eracrest`) deve ser definido antes de criar o app no Play Console.
+- **Atualização (03/12/2026, decidido pelo usuário):** convite do tutorial mantido em de "Zum ersten Mal bei Eracrest?" e
+  fr "Première fois dans Eracrest ?". Pedido: proposta de 2–3 ícones do app (mobile-ux + marca-loja).
+
+## 03/12/2026 — Ícone do app: proposta B "Colina com estandarte" (mobile-ux) — escolhido pelo usuário
+- Ícone: topo de colina ao nascer do sol com estandarte vermelho e o "E" (letra da Marcellus SC em caminho), cores do
+  jogo, sem degradê. Propostas em `assets/icon/proposta/` (A brasão e C letra ficam como histórico).
+- Ponto de atenção levantado na proposta: em 48 px o "E" fica pequeno; ajustar a legibilidade na versão final.
+- A fazer: versão final (512×512 para a loja, camadas adaptativas de 108 dp, ícone monocromático do Android 13, favicon).
+
 ## 03/12/2026 — Publicação no itch.io (itch-publicador) — aprovado
 Plano completo em `docs/itch-divulgacao.md`.
 - **Preço:** "pague quanto quiser", mínimo 0.
 - **Ordem:** itch.io **antes** da Google Play (2–4 semanas antes), funcionando como teste aberto para recolher retorno.
-- **Nome da página e endereço:** **pendente**. O nome do jogo ainda está sendo decidido; retomar antes do lançamento.
+- **Nome da página e endereço:** **Eracrest**, endereço `<perfil>.itch.io/eracrest` (nome decidido em 03/12/2026,
+  seção "Nome do jogo: ERACREST").
 - **Conta e envio:** o usuário cria ou usa a conta e envia o zip pelo site do itch.io. O agente entrega pronto o zip,
   os textos e as imagens. Nada de butler nem de chave de API por enquanto.
 - **Duração anunciada:** cronometrar partidas reais no celular antes (qa-testes / mobile-ux) e só então escrever a
