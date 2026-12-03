@@ -288,6 +288,41 @@ diretamente (bloqueadas): é preciso confirmar antes de decidir.
 - Próximo passo: o usuário escolher entre **Eravia, Eravalia e Eravantis**; depois buscar à mão na Play Store, App Store e nas
   bases de marcas (INPI, EUIPO, USPTO), e registrar os domínios antes de anunciar.
 
+## 8. Nomes com base no inglês (pesquisados em 03/12/2026)
+
+Ideia: palavras inglesas curtas ligadas ao tema (era, coroa, reinado, forja, passo), juntadas num nome único, igual em todos
+os idiomas. Testei 74 combinações no RDAP do .com e no DNS público (.app, .game, .io) e pesquisei na web as que tinham
+.com livre. Lojas e bases de marcas continuam sem verificação direta.
+
+### Melhores com .com livre
+
+| Nome | Letras | Sentido em inglês | Fora do inglês | .com | .app / .game / .io | Conflitos achados | Nota |
+|---|---|---|---|---|---|---|---|
+| **Eracrest** | 8 | "Era" + **crest** (brasão; topo da colina) → "o brasão da era", "o auge da era". Combina com heráldica, coroa e tabuleiro. | Fácil de ler: "é-ra-krést". "Crest" não é conhecido fora do inglês, mas o nome soa bem e não tem sentido ruim. | **Livre** | livres | Nenhum jogo ou empresa. "Crest" é marca de pasta de dente (outro ramo). | **4** |
+| **Eraspire** | 8 | "Era" + **spire** (torre, pináculo) e lembra **aspire** (aspirar a algo maior). | "Aspirar" existe em pt/es/it/fr, mas em pt/es também é o verbo do aspirador de pó. Pronúncia varia: "é-ras-PAIR" (en) e "e-ras-PÍ-re" (it). | **Livre** | livres | Nenhum jogo. "Aspire" é muito usado (Acer Aspire, apps), o que atrapalha a busca. | **3** |
+| **Erastride** | 9 | "Era" + **stride** (passo largo, avançar) → "uma era de cada vez". | "Stride" pouco conhecido; pode ser lido "Eras-tride". | **Livre** | livres | Nenhum. | **3** |
+
+### Descartados
+
+- **Erastorm**: já existe um jogo chamado "Erastorm" no itch.io.
+- **Erathrone, Erareign, Epochreign, Erasworn, Epochcrown**: o "th", o "g" mudo e o "epoch" são difíceis de pronunciar em pt/it/fr/es.
+- **Eraempires**: perto demais de "Age of Empires".
+- **Eralord, Erablaze, Eraclaim**: genéricos ou com um tom que não combina com o jogo.
+- **Eraforge, Erabound, Eraborn, Crownward, Kingstep, Agebound, Dawnrealm, Empyra**: bons, mas o .com já está ocupado
+  (.app e .game livres). Ficam como reserva se o .com não for prioridade.
+
+### Título na loja (exemplo com Eracrest)
+
+- en: "Eracrest: Empire Strategy" (25) · pt: "Eracrest: Estratégia por Eras" (29) · it: "Eracrest: Strategia di Imperi" (29)
+- de: "Eracrest: Strategiespiel" (24) · fr: "Eracrest : Stratégie d'Empire" (29) · es: "Eracrest: Estrategia de Imperios" (32 → usar "Eracrest: Estrategia" (20))
+
+### Conclusão
+
+- **Eracrest** é a melhor com base no inglês: tem sentido claro em inglês (o maior mercado), é fácil de pronunciar nas
+  outras línguas, tem o .com livre e não tem conflito encontrado.
+- Comparação com os anteriores: **Eravalia** soa mais latino e suave; **Eracrest** soa mais forte e "internacional".
+  Finalistas sugeridos agora: **Eracrest, Eravalia, Eravia**.
+
 ## Fontes (consultadas em 23/11/2026)
 
 - Lojas: [Empires Rise – Google Play](https://play.google.com/store/apps/details?id=com.oceanview.empiresrise&gl=US),
@@ -320,3 +355,4 @@ diretamente (bloqueadas): é preciso confirmar antes de decidir.
 - Pesquisa de alternativas (23/11/2026): [Eragon (Aptos)](https://aptosfoundation.org/ecosystem/project/eragon),
   Erevael (página na Steam, achada na busca; link exato não confirmado), [Aevoria (ModDB)](https://www.moddb.com/games/aevoria),
   [Eravant (CB Insights)](https://www.cbinsights.com/company/eravant), [Ervália (Wikipedia)](https://en.wikipedia.com/wiki/Erv%C3%A1lia).
+- Nomes em inglês (03/12/2026): Erastorm (itch.io, gleenxstudio) — https://gleenxstudio.itch.io/erastorm-ep1-sandstorm/community
