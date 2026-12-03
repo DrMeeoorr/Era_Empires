@@ -394,3 +394,21 @@ Nenhuma regra, número ou IA mudou (impressões digitais **39190b06** / **5c97e2
   passou a se chamar "Como vencer" e as 4 chaves ficam sempre à vista; a chave **Supremacia** é o único controle.
   Desligada, grava `supremacyEnabled=false` (igual ao antigo Conquista) e `victories.supremacy=false`. Configurações e
   saves antigos em Conquista abrem com a chave desligada. As referências a Clássica/Conquista acima são históricas.
+
+## 03/12/2026 — Publicação no itch.io (itch-publicador) — aprovado
+Plano completo em `docs/itch-divulgacao.md`.
+- **Preço:** "pague quanto quiser", mínimo 0.
+- **Ordem:** itch.io **antes** da Google Play (2–4 semanas antes), funcionando como teste aberto para recolher retorno.
+- **Nome da página e endereço:** **pendente**. O nome do jogo ainda está sendo decidido; retomar antes do lançamento.
+- **Conta e envio:** o usuário cria ou usa a conta e envia o zip pelo site do itch.io. O agente entrega pronto o zip,
+  os textos e as imagens. Nada de butler nem de chave de API por enquanto.
+- **Duração anunciada:** cronometrar partidas reais no celular antes (qa-testes / mobile-ux) e só então escrever a
+  frase de venda com o número medido.
+- **Canais externos:** só **Reddit** (r/WebGames, r/StrategyGames, r/IndieGaming), respeitando as regras de
+  autopromoção de cada comunidade. Sem vídeos curtos, Discord ou comunidades brasileiras por enquanto.
+- **Jams:** só as que aceitam jogo já pronto (vitrines). Nenhum projeto separado.
+- **Avaliações e comentários:** os dois ligados.
+- **Link do GitHub:** não aparece na página. O itch.io é o endereço principal para jogar.
+- **Retorno dos jogadores:** registrado em `docs/itch-retorno.md`.
+- **Idiomas da página:** texto completo em inglês e português, mais uma frase curta em italiano, alemão e francês
+  (escrita pelo tradutor).
