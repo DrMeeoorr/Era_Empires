@@ -412,3 +412,7 @@ Plano completo em `docs/itch-divulgacao.md`.
 - **Retorno dos jogadores:** registrado em `docs/itch-retorno.md`.
 - **Idiomas da página:** texto completo em inglês e português, mais uma frase curta em italiano, alemão e francês
   (escrita pelo tradutor).
+- **Atualização (03/12/2026, aprovado pelo usuário):** duração anunciada **"cerca de 15 minutos" / "about 15 minutes"**,
+  com base na cronometragem por automação do qa-testes (`docs/duracao-partida.md`): no padrão (Médio, 1 rival, 30 eras)
+  o jogador médio leva 9–11 min e o novato 16–21 min. Não anunciar "10 minutos". Vale confirmar com 2–3 partidas
+  cronometradas no celular.

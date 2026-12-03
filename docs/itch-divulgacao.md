@@ -14,8 +14,8 @@ Convenções deste documento:
 - **Marcadores que ainda faltam preencher** (não publicar com eles):
   - **[NOME DO JOGO]** — nome do jogo e título da página: **PENDENTE** (o nome ainda está sendo decidido).
   - **[endereço]** — endereço da página no itch (`<perfil>.itch.io/[endereço]`): **PENDENTE**, depende do nome.
-  - **[duração medida — aguardando cronometragem do qa-testes]** — tempo de uma partida, a medir em partidas reais no
-    celular.
+  - **"cerca de 15 minutos" / "about 15 minutes"** — duração anunciada, aprovada em 03/12/2026 a partir da
+    cronometragem do qa-testes (`docs/duracao-partida.md`).
   - **[frase do tradutor — it/de/fr]** — frases curtas em italiano, alemão e francês, a escrever pelo agente `tradutor`.
 - Toda ação externa (deixar a página pública, postar devlog, postar no fórum do itch, inscrever em jam, postar no
   Reddit) **só acontece com aprovação explícita do usuário**.
@@ -28,12 +28,11 @@ Convenções deste documento:
 
 ### Frase de venda
 
-- **pt-BR:** "Uma guerra de impérios inteira na palma da mão, em [duração medida — aguardando cronometragem do
-  qa-testes]: divida o ouro, ataque e vença, uma era de cada vez."
-- **Inglês:** "A whole war of empires in your pocket, in [duração medida — aguardando cronometragem do qa-testes]:
+- **pt-BR:** "Uma guerra de impérios inteira na palma da mão, em cerca de 15 minutos: divida o ouro, ataque e vença, uma era de cada vez."
+- **Inglês:** "A whole war of empires in your pocket, in about 15 minutes:
   split your gold, attack, and win — one era at a time."
 
-("Uma era de cada vez" / "One era at a time" já é o lema da tela inicial.) Decidido: **não anunciar duração estimada**.
+("Uma era de cada vez" / "One era at a time" já é o lema da tela inicial.) Decidido: anunciar **"cerca de 15 minutos"** (medido; ver `docs/duracao-partida.md`).
 O qa-testes / mobile-ux cronometram 3–5 partidas reais no celular (mapa Original, 1 rival, 15 e 30 eras) e só então o
 número medido entra no lugar do marcador, em todos os textos deste documento.
 
@@ -91,13 +90,12 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 - **Endereço:** `<perfil>.itch.io/[endereço]` — pendente; depende do nome. Conferir se o itch aceita/normaliza acentos
   no endereço (preferir sem acento).
 - **Subtítulo curto** (campo "short description / tagline" — conferir o limite de caracteres):
-  - en: "Split your gold, attack, win. A pocket-sized 4X in [duração medida — aguardando cronometragem do qa-testes]."
-  - pt-BR: "Divida o ouro, ataque, vença. Estratégia de bolso em [duração medida — aguardando cronometragem do
-    qa-testes]."
+  - en: "Split your gold, attack, win. A pocket-sized 4X in about 15 minutes."
+  - pt-BR: "Divida o ouro, ataque, vença. Estratégia de bolso em cerca de 15 minutos."
 
 ### Texto longo — inglês (vai primeiro na página)
 
-> **A whole war of empires in your pocket, in [duração medida — aguardando cronometragem do qa-testes].**
+> **A whole war of empires in your pocket, in about 15 minutes.**
 >
 > [NOME DO JOGO] is a turn-based strategy game made for your phone. Each era you do three things:
 >
@@ -131,7 +129,7 @@ O que **não** dizer: "funciona offline" (o jogo não é instalável/PWA; só co
 
 ### Texto longo — português (logo abaixo do inglês)
 
-> **Uma guerra de impérios inteira na palma da mão, em [duração medida — aguardando cronometragem do qa-testes].**
+> **Uma guerra de impérios inteira na palma da mão, em cerca de 15 minutos.**
 >
 > [NOME DO JOGO] é um jogo de estratégia por turnos feito para o celular. A cada era você faz três coisas:
 >
@@ -191,7 +189,7 @@ EMPIRES no francês, conforme `docs/idiomas.md`), depois que [NOME DO JOGO] for 
 | Plataforma | HTML5 (navegador) |
 | Idiomas | English, Portuguese (Brazil), Portuguese (Portugal), Italian, German, French — conferir como o itch lista pt-BR/pt-PT |
 | Entrada | Touchscreen, Mouse |
-| Duração média ("average session") | Escolher depois da cronometragem a opção que mais se aproxima da [duração medida — aguardando cronometragem do qa-testes] (conferir as opções atuais) |
+| Duração média ("average session") | Escolher a opção que mais se aproxima de cerca de 15 minutos (conferir as opções atuais) |
 | Multijogador | Não (single player) |
 | Classificação de conteúdo | Sem violência gráfica (combate abstrato num mapa); conferir o questionário de conteúdo do itch |
 | Preço | **Decidido:** "pague quanto quiser" ("No payments" não; "Donate"/"Pay what you want" com **mínimo 0**). Não pedir doação antes de jogar: conferir a opção que mostra o pedido só depois ou nunca. Conferir se o itch exige configurar pagamentos/dados fiscais para receber. |
@@ -379,7 +377,7 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 
 ### Texto 1 — r/WebGames / fórum do itch (lançamento)
 
-**Título:** [NOME DO JOGO] — a pocket 4X you can finish in [duração medida — aguardando cronometragem do qa-testes]
+**Título:** [NOME DO JOGO] — a pocket 4X you can finish in about 15 minutes
 [HTML5, mobile]
 
 > Hi! I made [NOME DO JOGO], a small turn-based strategy game for the phone (it works on desktop too).
@@ -406,7 +404,7 @@ O mesmo texto 1 serve para o fórum do itch (seção de lançamentos).
 > two eras to start but pays forever and makes attacks cheaper. Rivals have different styles (Builder, Scientific,
 > Aggressive…) and react to you.
 >
-> A game takes [duração medida — aguardando cronometragem do qa-testes]; there's also an unlimited mode and bigger
+> A game takes about 15 minutes; there's also an unlimited mode and bigger
 > maps with Science and Works victories. Free to play in the browser, pay what you want (link in the comments, if
 > the rules allow — otherwise in the post).
 >
@@ -466,7 +464,7 @@ O registro fica em **`docs/itch-retorno.md`** (decidido), com o modelo de tabela
 
 ## 6. Checklist rápido do dia D
 
-- [ ] Marcadores trocados: [NOME DO JOGO], [endereço], duração medida, frases do tradutor (it/de/fr).
+- [ ] Marcadores trocados: [NOME DO JOGO], [endereço], frases do tradutor (it/de/fr).
 - [ ] Zip testado (360 × 640 e computador, sem erro no console nem 404).
 - [ ] Página: título, subtítulo, textos en + pt-BR, frases it/de/fr, capa, 5 capturas, GIF, tags, gênero, idiomas.
 - [ ] Preço: "pague quanto quiser", mínimo 0, sem pedido de doação antes de jogar.
