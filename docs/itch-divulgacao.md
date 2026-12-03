@@ -14,7 +14,6 @@ Convenções deste documento:
 - **Marcadores que ainda faltam preencher** (não publicar com eles):
   - **[NOME DO JOGO]** — nome do jogo e título da página: **PENDENTE** (o nome ainda está sendo decidido).
   - **[endereço]** — endereço da página no itch (`<perfil>.itch.io/[endereço]`): **PENDENTE**, depende do nome.
-  - **[frase do tradutor — it/de/fr]** — frases curtas em italiano, alemão e francês, a escrever pelo agente `tradutor`.
 - Toda ação externa (deixar a página pública, postar devlog, postar no fórum do itch, inscrever em jam, postar no
   Reddit) **só acontece com aprovação explícita do usuário**.
 - **Quem envia:** o **usuário**, pelo site do itch.io, com a conta dele. O agente entrega prontos o zip, os textos e as
@@ -169,13 +168,12 @@ essas frases.
 
 | Idioma | Frase | Status |
 |---|---|---|
-| Italiano | [frase do tradutor — it] | aguardando o tradutor |
-| Alemão | [frase do tradutor — de] | aguardando o tradutor |
-| Francês | [frase do tradutor — fr] | aguardando o tradutor |
+| Italiano | [NOME DO JOGO] è un gioco di strategia a turni per smartphone, tutto in italiano: un'intera guerra di imperi in circa 15 minuti. Gioca subito: dividi l'oro, attacca e vinci, un'era alla volta. | pronto (tradutor, 03/12/2026) |
+| Alemão | [NOME DO JOGO] ist ein rundenbasiertes Strategiespiel fürs Handy, komplett auf Deutsch: ein ganzer Krieg der Imperien in etwa 15 Minuten. Spiel jetzt: Verteile dein Gold, greif an und gewinne – eine Ära nach der anderen. | pronto (tradutor, 03/12/2026) |
+| Francês | [NOME DO JOGO] est un jeu de stratégie au tour par tour pour mobile, entièrement en français : toute une guerre d'empires en 15 minutes environ. Jouez dès maintenant : répartissez l'or, attaquez et gagnez, une ère à la fois. | pronto (tradutor, 03/12/2026) |
 
-Pedido ao tradutor: uma frase por idioma, no tom da frase de venda, dizendo que o jogo é de estratégia por turnos
-para o celular e está completo no idioma; usar o nome do jogo naquele idioma (hoje IMPERI no italiano, IMPERIEN no alemão,
-EMPIRES no francês, conforme `docs/idiomas.md`), depois que [NOME DO JOGO] for decidido.
+Frases escritas pelo tradutor em 03/12/2026. Quando o nome for decidido, basta trocar [NOME DO JOGO] pelo nome
+naquele idioma (hoje IMPERI no italiano, IMPERIEN no alemão, EMPIRES no francês, conforme `docs/idiomas.md`).
 
 ### Classificação e campos da página
 
@@ -273,7 +271,7 @@ O itch.io entra **2 a 4 semanas antes da Google Play (G)**, como **teste aberto*
 |---|---|---|
 | D-14 | Decidir o **nome do jogo e o endereço** (único item pendente). | usuário |
 | D-14 | Cronometrar 3–5 partidas no celular (Original, 1 rival, 15 e 30 eras) e trocar o marcador de duração nos textos. | qa-testes / mobile-ux → itch-publicador |
-| D-12 | Pedir ao tradutor as frases curtas em it/de/fr (com o nome já decidido). | itch-publicador → tradutor |
+| D-12 | Trocar [NOME DO JOGO] nas frases em it/de/fr (já escritas) e pedir ao tradutor uma revisão final. | itch-publicador → tradutor |
 | D-12 | Criar ou usar a conta do itch; montar o perfil do criador (foto, bio curta, sem link do GitHub). | usuário |
 | D-12 | Gerar o pacote, rodar os testes, testar o zip localmente. | itch-publicador + qa-testes |
 | D-10 | Produzir capa, 5 capturas e GIF. | itch-publicador + mobile-ux |
@@ -462,7 +460,7 @@ O registro fica em **`docs/itch-retorno.md`** (decidido), com o modelo de tabela
 
 ## 6. Checklist rápido do dia D
 
-- [ ] Marcadores trocados: [NOME DO JOGO], [endereço], frases do tradutor (it/de/fr).
+- [ ] Marcadores trocados: [NOME DO JOGO] (inclusive nas frases it/de/fr) e [endereço].
 - [ ] Zip testado (360 × 640 e computador, sem erro no console nem 404).
 - [ ] Página: título, subtítulo, textos en + pt-BR, frases it/de/fr, capa, 5 capturas, GIF, tags, gênero, idiomas.
 - [ ] Preço: "pague quanto quiser", mínimo 0, sem pedido de doação antes de jogar.
