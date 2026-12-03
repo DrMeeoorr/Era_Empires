@@ -1,4 +1,4 @@
-/* Impérios — base: cores, tipografia, botões, cartões, tabelas, avisos. Carregado nas duas versões. */
+/* Eracrest — base: cores, tipografia, botões, cartões, tabelas, avisos. Carregado nas duas versões. */
 /* Versão do jogador: o que é só de desenvolvimento fica escondido. */
 .player-build .dev-only{display:none!important}
 :root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--line:#2a3b55;--text:#edf3fc;--muted:#9fb0c7;--gold:#f4bd50;--blue:#62a8ff;--green:#56d6a1;--red:#ff737b;--purple:#b49aff}
