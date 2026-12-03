@@ -40,7 +40,9 @@ inclui espaços e pontuação.
 > • De 1 a 3 rivais e cinco dificuldades, de Muito fácil a Lendário.
 > • Mapa padrão ou sorteado, em quatro tamanhos.
 > • Sete terrenos: só visuais ou com efeitos no jogo.
-> • Partidas curtas (cerca de 12 minutos no mapa original) ou sem limite de eras.
+> • Partidas de 10 a 15 minutos no mapa original, ou longas, sem limite de eras, em mapas até 4× maiores.
+> • Estratégia por turnos: cada era é um turno, e você pensa o quanto quiser.
+> • Jogue sem internet: tudo funciona offline, e a partida fica salva no aparelho. *(só no app Android; ver seção 4)*
 > • Tutorial rápido e 12 medalhas para conquistar.
 > • Em português, inglês, italiano, alemão e francês.
 
@@ -52,8 +54,8 @@ Notas sobre o texto:
   "Você escolhe quais vitórias valem", porque os tipos de vitória passaram a ser escolhidos em "Como vencer"
   (decisão de 23/11/2026).
 - **Não há** menção a multijogador, compras, anúncios nem preço. Não incluir sem pedido do usuário.
-- "Funciona sem internet" / "offline" **ainda não aparece** no texto: só entra quando o `arquiteto` confirmar que o
-  app Android funciona sem rede (seção 4).
+- "Offline" (03/12/2026, `arquiteto`): **pode usar, só na ficha do app Android**, que leva os arquivos do jogo dentro.
+  Não usar para o site (GitHub Pages precisa de internet para abrir). Não prometer nuvem, sincronização ou backup.
 
 ## 2. Palavras de busca
 
@@ -64,8 +66,8 @@ Não há volume oficial de busca no Play; os números de terceiros que achei est
 
 | Idioma | Termos | Onde já aparecem (pt-BR) |
 |---|---|---|
-| pt-BR / pt-PT | **Eracrest**, jogo de estratégia, estratégia por eras, estratégia por turnos, conquista, conquistar regiões, império, mapa, rivais; *estratégia offline / sem internet* (só depois de confirmar) | título: estratégia, eras · curta: conquiste, regiões, império, era · longa: o resto |
-| en | Eracrest, strategy game, empire strategy, turn-based strategy, conquest, empire builder, eras, map; *offline strategy* (a confirmar) | — |
+| pt-BR / pt-PT | **Eracrest**, jogo de estratégia, estratégia por eras, estratégia por turnos, conquista, conquistar regiões, império, mapa, rivais; estratégia offline / sem internet (só na ficha do app) | título: estratégia, eras · curta: conquiste, regiões, império, era · longa: o resto |
+| en | Eracrest, strategy game, empire strategy, turn-based strategy, conquest, empire builder, eras, map; offline strategy (app only) | — |
 | it | Eracrest, giochi di strategia, strategia a turni, conquista, impero, ere; *strategia offline / senza internet* | — |
 | de | Eracrest, Strategiespiel, Rundenstrategie, Eroberung, Imperium, Ären; *Strategie offline / ohne Internet* | — |
 | fr | Eracrest, jeu de stratégie, stratégie au tour par tour, conquête, empire, ères; *stratégie hors ligne / sans internet* | — |
@@ -100,11 +102,11 @@ Para o `tradutor` conferir:
 
 | Ponto do texto | Quem confirma | Situação em 03/12/2026 |
 |---|---|---|
-| **Offline / sem internet**: só usar quando o app Android funcionar sem rede de fato (hoje o jogo é uma página web; a fonte já está no próprio jogo) | `arquiteto` | Não confirmado. Fora do texto por enquanto. |
-| **"Cerca de 12 minutos no mapa original"** (estimativa: Original, 1 rival, Médio, sem limite: 27 eras, ~12 min; `docs/decisoes.md`, 22/11/2026). Com 15 ou 30 eras pode ser menos. | `game-designer` | Estimativa por simulação, não medida com jogadores. |
-| **"Por turnos"** como descrição do jogo (cada era o jogador divide o Ouro e dá ordens) | `game-designer` | Não usado no pt-BR; só como alternativa em en/it. |
+| **Offline / sem internet**: só usar quando o app Android funcionar sem rede de fato (hoje o jogo é uma página web; a fonte já está no próprio jogo) | `arquiteto` | **Confirmado em 03/12/2026, com condições.** O jogo não carrega nada de fora (sem CDN, fontes externas, analytics ou chamadas de rede); salvamento local; testado com a rede bloqueada: 3 eras jogadas e partida retomada após recarregar. Condições: app Capacitor com os arquivos locais (sem `server.url`), `storage.js` → `@capacitor/preferences`, nada que use rede no app (analytics, anúncios, Play Games, compras), e testar em modo avião antes de publicar. |
+| **"Cerca de 12 minutos no mapa original"** (estimativa: Original, 1 rival, Médio, sem limite: 27 eras, ~12 min; `docs/decisoes.md`, 22/11/2026). Com 15 ou 30 eras pode ser menos. | `game-designer` | **Corrigido em 03/12/2026 para "10 a 15 minutos".** Partida padrão (Médio, 1 rival, 30 eras, Original): 26,4 eras em média (240 simulações) × 20–40 s por era ≈ 13 min. 15 eras: 6–9 min; 2–3 rivais: 15–20 min; 4× com 3 rivais sem limite: ~26 min. Estimativa, ninguém foi cronometrado. |
+| **"Por turnos"** como descrição do jogo (cada era o jogador divide o Ouro e dá ordens) | `game-designer` | **Confirmado em 03/12/2026.** Cada era é um turno, com ordens resolvidas ao mesmo tempo (como Diplomacy). Título pt-BR continua "Estratégia por Eras"; "por turnos" entra na descrição longa. en "Turn-Based Strategy", it "a turni", de "Rundenstrategie", fr "au tour par tour" corretos. Não usar "4X". |
 | **"De 1 a 3 rivais"** (é o que a tela Nova partida mostra) | `mobile-ux` | Conferido no dicionário pt-BR (`setup.rivals1/2/3`) em 03/12/2026. |
-| **Cinco dificuldades**, **quatro tamanhos de mapa**, **sete terrenos**, **12 medalhas** | `game-designer` / `mobile-ux` | Conforme `docs/decisoes.md`; reconfirmar antes de publicar. |
+| **Cinco dificuldades**, **quatro tamanhos de mapa**, **sete terrenos**, **12 medalhas** | `game-designer` / `mobile-ux` | **Conferido no código em 03/12/2026**: `DIFFICULTIES`, `MAP_SIZES`, `TERRAINS`, `MEDALS`. O motor aceita até 5 rivais, mas só nos laboratórios: não anunciar mais de 3. |
 | **Vitórias**: Domínio 70%, Supremacia, Eliminação, Grande Descoberta e Maravilha só nos mapas 2×–4×, escolha em "Como vencer" | `game-designer` | Conforme `docs/decisoes.md` (23/11/2026). |
 | **Idiomas** ("português, inglês, italiano, alemão e francês"; pt-BR e pt-PT) | `tradutor` | Os 6 dicionários existem em `src/i18n/`. |
 | **Nome "Eracrest" no jogo** (título da tela, aba, ícone, textos) já trocado antes de gerar capturas para a loja | `tradutor`, `arquiteto`, `mobile-ux` | Em andamento por outros agentes. |
@@ -170,4 +172,5 @@ registro da marca. Não comprei, registrei nem criei nada.
 **Depois de decidir**
 - [ ] Liberar a ficha para o `tradutor` (descrição longa em en, pt-PT, it, de, fr; revisão dos títulos e das
       descrições curtas da seção 3).
-- [ ] Respostas de `arquiteto` e `game-designer` sobre offline, duração e "por turnos" (seção 4).
+- [x] Respostas de `arquiteto` e `game-designer` sobre offline, duração e "por turnos" (seção 4) — 03/12/2026.
+- [ ] Antes de publicar: abrir o app Android em modo avião e jogar uma era.
